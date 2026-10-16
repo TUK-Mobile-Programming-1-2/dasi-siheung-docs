@@ -1,0 +1,142 @@
+{
+  "date": "2026-10-16",
+  "status": "reference-only-no-implementation",
+  "files": [
+    {
+      "source": "docs/project/features.md",
+      "destination": "reference/project/features.md",
+      "sourceSha256": "a5b969131039dff774e8f4503fbcec4a1cf61eb826f50f251cb760dd901f835e",
+      "sha256": "19ac5ae51d1a0c2e6580b277864973401c1bd492f68f6ec9b3c0edfaf8a4854b",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": true
+    },
+    {
+      "source": "docs/project/requirements.md",
+      "destination": "reference/project/requirements.md",
+      "sourceSha256": "6dddf2ca6bb28cf345b9e862068247452a38c9ee991048698b031f849c21f335",
+      "sha256": "fa902a5c5bcfa44d4446e5f5e4cf5200a6a24bc64ef76f1557e01e8753cb1622",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": true
+    },
+    {
+      "source": "docs/project/scope.md",
+      "destination": "reference/project/scope.md",
+      "sourceSha256": "caa2d1d5ca17035575dabf7a00c1e2d61a0acd65a475170901ca952ebb149910",
+      "sha256": "fd93b54c7118762aaa4aba1282d0cda96d9beb9246f01003a000be78d1d48902",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": true
+    },
+    {
+      "source": "docs/project/PRD.md",
+      "destination": "reference/project/PRD.md",
+      "sourceSha256": "a9b59b4e666232e6568d20d8271be659069a8e4cf1be54236152607c0c7017f8",
+      "sha256": "179dde2383d21853eb353da1e1e19f2b7966441aca82e9b08337cddacb177319",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": true
+    },
+    {
+      "source": "docs/project/screens-android.md",
+      "destination": "reference/project/screens-android.md",
+      "sourceSha256": "866614bc49a7fb982d8b73fd010c63e767851b382321b5cb6560dc89c840ec19",
+      "sha256": "2bb48bd17967bacd2eb81922e043d38014776592818dd395ae98b5e2899d7c24",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": true
+    },
+    {
+      "source": "docs/project/2026-10-15-team-development.md",
+      "destination": "reference/project/2026-10-15-team-development.md",
+      "sourceSha256": "4fd424dd75f013a4fbe10442824bed82feb2a35fc2a5c0c50597985d0b201efe",
+      "sha256": "385792b620efe6f457341aeb7643e7a2d281863a1e06ae3f7467dde8b333e915",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": true
+    },
+    {
+      "source": "docs/project/2026-10-14-presentation-source.md",
+      "destination": "reference/project/2026-10-14-presentation-source.md",
+      "sourceSha256": "240312999d8cbf4ca396658adb058fa35232cf9a5faae85fd54c445c11bd2629",
+      "sha256": "59134746671002c2f8a2104c58173828ab9af580851ee1b9dcdd0a7e649991c0",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": true
+    },
+    {
+      "source": "docs/project/2026-10-04-notion-discussion-source.md",
+      "destination": "reference/project/2026-10-04-notion-discussion-source.md",
+      "sourceSha256": "ff4ab34b8cc3bde77494a7a5bf251471f05e2a2cdc17557cf0d486a26311dc58",
+      "sha256": "738b6e2d4e9045085256bd2345261f0140be9c76b7deda2ad7947ba928bfde01",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": true
+    },
+    {
+      "source": "docs/project/2026-10-04-big-feature-discussion-source.md",
+      "destination": "reference/project/2026-10-04-big-feature-discussion-source.md",
+      "sourceSha256": "b457aa311e9995d857baa01c7497dbaa9d7690cca6840b25133731ec875a7589",
+      "sha256": "41a0dff02f4ae202d93335998550417790ab814bb37ed8234e932a43b946728b",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": true
+    },
+    {
+      "source": "docs/project/spacecloud-prd-2026-10-16/functional_prd.md",
+      "destination": "reference/prd-2026-10-16/functional_prd.md",
+      "sourceSha256": "87807333bbc858b6fcebe78b26ee12fad3fc44314a0920f78745fc04a8e76747",
+      "sha256": "b6d3bcd3170cf42c9696e336cf0082ecb304c80d6a932af630558319410b69b4",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": true
+    },
+    {
+      "source": "docs/project/spacecloud-prd-2026-10-16/screens_prd.md",
+      "destination": "reference/prd-2026-10-16/screens_prd.md",
+      "sourceSha256": "d9d98611fe0c5f0e511e1a41e0294f20c4d36c853b75c9f5533636f63dda8ad8",
+      "sha256": "37b78bf6182db2c41fce5b3d331fd6039ef3804742b477b0ae762cc528e94278",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": true
+    },
+    {
+      "source": "docs/project/spacecloud-prd-2026-10-16/design_prd.md",
+      "destination": "reference/prd-2026-10-16/design_prd.md",
+      "sourceSha256": "46b348c4aee510ca12ec67397271d45d2e40c0ec4858f5c9b776f4b9e12534ed",
+      "sha256": "1bfe8c68d73ef6a1b3476344ca38459e5f9b1b7555b8b074232bf65739359204",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": true
+    },
+    {
+      "source": "docs/project/spacecloud-prd-2026-10-16/wireframe_prd.md",
+      "destination": "reference/prd-2026-10-16/wireframe_prd.md",
+      "sourceSha256": "d25187bb710aaeffde5e8d16e0dc1d9d826a1c7b952c82021991f9e1d1cbde81",
+      "sha256": "0a623fa390a1dcda8bafcba970add2d811af9967297bd3de8a759fed22d2efe5",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": true
+    },
+    {
+      "source": "docs/project/spacecloud-prd-2026-10-16/rea_analysis.md",
+      "destination": "reference/prd-2026-10-16/rea_analysis.md",
+      "sourceSha256": "fa72c6175b592b2cb9b9697be6a8913257c4094c29501580c3ef750fba98b038",
+      "sha256": "fd93fb98973009b99b1b8c525e554d6ee4fa64e7b0ab3fc65f5ed1da4ecdcffc",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": true
+    },
+    {
+      "source": "docs/project/spacecloud-prd-2026-10-16/notion_alignment.md",
+      "destination": "reference/prd-2026-10-16/notion_alignment.md",
+      "sourceSha256": "3f0601853967f2acd428ae2083a3b9b7babbc4734dcb4e87589c3797856ef055",
+      "sha256": "89a46494e4c3e190bac05047ba09a9034d07a8a692b0d1b41745f67e4c9b0815",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": true
+    },
+    {
+      "source": "docs/decisions/0007-phone-and-password-authentication.md",
+      "destination": "reference/decisions/0007-phone-and-password-authentication.md",
+      "sourceSha256": "13e4455406e2cbc035ed1f99949d1b0363bde554e218e9ceda4d74319b682b3f",
+      "sha256": "4fb7a6cffbf8a5ea15fbdfc4434c07766e8ab8b66cb25cfa97de22aa16e0b959",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": true
+    },
+    {
+      "source": "user-supplied/project-proposal.pdf",
+      "destination": "reference/source/project-proposal.pdf",
+      "sourceSha256": "a0a0d63fa97f09ce34642c9ec3c794d3ef510091203b570997fd47d6e43fb23f",
+      "sha256": "a0a0d63fa97f09ce34642c9ec3c794d3ef510091203b570997fd47d6e43fb23f",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": false
+    }
+  ]
+}
