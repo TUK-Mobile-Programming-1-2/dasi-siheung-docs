@@ -1,7 +1,9 @@
 # 다시시흥 디자인 PRD
 
+> 보존된 설계 초안입니다. 본문의 화면 ID·필수 기능·API·정책 수치·자동 마감은 미채택일 수 있습니다. 활성 기준은 문서 저장소의 docs/product-scope.md와 docs/pending-decisions.md를 따르며 새 계약으로 사용하지 않습니다.
+
 **이전 설계 참고자료** — 새 개발팀의 확정 계약이나 새 코드의 실행 결과가 아닙니다.
-최신 범위는 [개발 인계 기준](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-docs/blob/main/docs/product-scope.md)을 우선합니다. 관리자 웹은 제외하며 이전 시제품 코드는 이관하지 않습니다.
+최신 범위는 [개발 인계 기준](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-docs/blob/main/docs/product-scope.md)을 우선합니다. 이전 시제품 코드는 이관하지 않습니다. 관리자 웹의 현재 범위는 공간 검수·승인·보완 요청이며 과거의 전체 관리자 기능군을 승인한 것은 아닙니다.
 
 버전 0.2 · 2026-10-16 · Android · REA 분석 중심 설계안.
 출처: [REA E01~E06](rea_analysis.md). 관찰한 정보 구조를 활용하며 색·치수·문구는 다시시흥 규격이다. 기존 토큰은 유지하고 아래 확장 토큰은 디자인 담당→기획·조정 담당 계약 반영 대상이다. 기존 계약을 이 문서로 자동 동결하지 않는다.

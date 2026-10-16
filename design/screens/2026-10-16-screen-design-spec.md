@@ -1,11 +1,13 @@
 # 다시시흥 화면 설계 및 디자인 상세 명세서 (Screen Design Specification)
 
+> 보존된 설계 초안입니다. 본문의 화면 ID·필수 기능·API·정책 수치·자동 마감은 미채택일 수 있습니다. 활성 기준은 문서 저장소의 docs/product-scope.md와 docs/pending-decisions.md를 따르며 새 계약으로 사용하지 않습니다.
+
 **이전 설계 참고자료** — 새 개발팀의 확정 계약이나 새 코드의 실행 결과가 아닙니다.
-최신 범위는 [개발 인계 기준](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-docs/blob/main/docs/product-scope.md)을 우선합니다. 관리자 웹은 제외하며 이전 시제품 코드는 이관하지 않습니다.
+최신 범위는 [개발 인계 기준](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-docs/blob/main/docs/product-scope.md)을 우선합니다. 이전 시제품 코드는 이관하지 않습니다. 관리자 웹의 현재 범위는 공간 검수·승인·보완 요청이며 과거의 전체 관리자 기능군을 승인한 것은 아닙니다.
 
 **문서 버전**: 2026-10-16 v0.2 (스페이스클라우드 REA 재분석 및 신규 PRD 정본 동기화)
 **작성자**: 디자인 담당 Design Author
-**검토 기준**: [design_prd.md](../prd/2026-10-16/design_prd.md), [functional_prd.md](../prd/2026-10-16/functional_prd.md), [screens_prd.md](../prd/2026-10-16/screens_prd.md), [wireframe_prd.md](../prd/2026-10-16/wireframe_prd.md), [rea_analysis.md](../prd/2026-10-16/rea_analysis.md)
+**검토 기준**: [design_prd.md](../../reference/prd-2026-10-16/design_prd.md), [functional_prd.md](../../reference/prd-2026-10-16/functional_prd.md), [screens_prd.md](../../reference/prd-2026-10-16/screens_prd.md), [wireframe_prd.md](../../reference/prd-2026-10-16/wireframe_prd.md), [rea_analysis.md](../prd/2026-10-16/rea_analysis.md)
 
 ---
 
@@ -15,18 +17,18 @@
 
 ### 1.1 소스 PRD 무결성 검증 (SHA-256 Hashes)
 
-| 소스 PRD 문서 (자급 사본 경로)                                                   | SHA-256 해시                                                       | 주요 반영 내용                                                                                 |
-| :------------------------------------------------------------------------------- | :----------------------------------------------------------------- | :--------------------------------------------------------------------------------------------- |
-| [`design/prd/2026-10-16/design_prd.md`](../prd/2026-10-16/design_prd.md)         | `46b348c4aee510ca12ec67397271d45d2e40c0ec4858f5c9b776f4b9e12534ed` | 머티리얼 블루/슬레이트 그린 팔레트, 48dp 터치 타깃, SpaceCard, 비품 4분류                      |
-| [`design/prd/2026-10-16/functional_prd.md`](../prd/2026-10-16/functional_prd.md) | `87807333bbc858b6fcebe78b26ee12fad3fc44314a0920f78745fc04a8e76747` | F01~F21 기능 요구, 휴대폰 OTP 가입 및 듀얼 로그인, 서버 일정 중복 차단                         |
-| [`design/prd/2026-10-16/screens_prd.md`](../prd/2026-10-16/screens_prd.md)       | `d9d98611fe0c5f0e511e1a41e0294f20c4d36c853b75c9f5533636f63dda8ad8` | 28개 Android SCN ID 매핑, IA, 6대 표준 상태(Loading/Content/Empty/Error/Permission/Processing) |
-| [`design/prd/2026-10-16/wireframe_prd.md`](../prd/2026-10-16/wireframe_prd.md)   | `d25187bb710aaeffde5e8d16e0dc1d9d826a1c7b952c82021991f9e1d1cbde81` | WF-00~WF-10 와이어프레임 구조, Compact/Medium 반응형 창 그리드                                 |
-| [`design/prd/2026-10-16/rea_analysis.md`](../prd/2026-10-16/rea_analysis.md)     | `9789706985e2e22bad8ab982c32aa03f81aed00dee6e59b36fd76307e51b130b` | REA E01~E06 근거 및 선별 시각 증거 7종 매핑                                                    |
+| 소스 PRD 문서 (자급 사본 경로)                                                                | SHA-256 해시                                                       | 주요 반영 내용                                                                                 |
+| :-------------------------------------------------------------------------------------------- | :----------------------------------------------------------------- | :--------------------------------------------------------------------------------------------- |
+| [`design/prd/2026-10-16/design_prd.md`](../../reference/prd-2026-10-16/design_prd.md)         | `46b348c4aee510ca12ec67397271d45d2e40c0ec4858f5c9b776f4b9e12534ed` | 머티리얼 블루/슬레이트 그린 팔레트, 48dp 터치 타깃, SpaceCard, 비품 4분류                      |
+| [`design/prd/2026-10-16/functional_prd.md`](../../reference/prd-2026-10-16/functional_prd.md) | `87807333bbc858b6fcebe78b26ee12fad3fc44314a0920f78745fc04a8e76747` | F01~F21 기능 요구, 휴대폰 OTP 가입 및 듀얼 로그인, 서버 일정 중복 차단                         |
+| [`design/prd/2026-10-16/screens_prd.md`](../../reference/prd-2026-10-16/screens_prd.md)       | `d9d98611fe0c5f0e511e1a41e0294f20c4d36c853b75c9f5533636f63dda8ad8` | 28개 Android SCN ID 매핑, IA, 6대 표준 상태(Loading/Content/Empty/Error/Permission/Processing) |
+| [`design/prd/2026-10-16/wireframe_prd.md`](../../reference/prd-2026-10-16/wireframe_prd.md)   | `d25187bb710aaeffde5e8d16e0dc1d9d826a1c7b952c82021991f9e1d1cbde81` | WF-00~WF-10 와이어프레임 구조, Compact/Medium 반응형 창 그리드                                 |
+| [`design/prd/2026-10-16/rea_analysis.md`](../prd/2026-10-16/rea_analysis.md)                  | `9789706985e2e22bad8ab982c32aa03f81aed00dee6e59b36fd76307e51b130b` | REA E01~E06 근거 및 선별 시각 증거 7종 매핑                                                    |
 
 ### 1.2 아키텍처 결정 기록(ADR) 준수 현황
 
-- **[ADR 0007](../prd/decisions/0007-phone-and-password-authentication.md)** (`13e4455406e2cbc035ed1f99949d1b0363bde554e218e9ceda4d74319b682b3f`): 패스키 기본 인증 체계에서 휴대폰 번호 OTP 인증 가입 및 휴대폰 번호/아이디 듀얼 로그인 체계로 전환. 동일 `accountId`로 두 경로 모두 인가.
-- **[ADR 0008](../prd/decisions/0008-local-mvp-implementation.md)** (`dbc1fdc13c79d10654293fc258ed360f7791a1228978b0788a58e60ba9232b27`): 개인 로컬 MVP 프로토타입 구현 보류 해제 및 첫 메인 홈 본문 비움(`WF-00`, `home/blank`) 정책 준수.
+- **[ADR 0007](../../reference/decisions/0007-phone-and-password-authentication.md)** (`13e4455406e2cbc035ed1f99949d1b0363bde554e218e9ceda4d74319b682b3f`): 패스키 기본 인증 체계에서 휴대폰 번호 OTP 인증 가입 및 휴대폰 번호/아이디 듀얼 로그인 체계로 전환. 동일 `accountId`로 두 경로 모두 인가.
+- **ADR 0008 (이전 자료 참조 삭제)** (`dbc1fdc13c79d10654293fc258ed360f7791a1228978b0788a58e60ba9232b27`): 개인 로컬 MVP 프로토타입 구현 보류 해제 및 첫 메인 홈 본문 비움(`WF-00`, `home/blank`) 정책 준수.
 - **ADR 0009 (이전 자료의 참조, 이관 제외)** (`860599344ca3c5c096bf1ad04c8627ab8be142c377bd1662127864f520a682f4`): 관리자 인증은 아이디/비밀번호 기반 독립 웹(`SCN-ADM-04`)으로 분리. Android 앱 내 관리자 UI 탑재 배제.
 
 ---

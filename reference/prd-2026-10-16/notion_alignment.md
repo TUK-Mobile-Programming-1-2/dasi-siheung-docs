@@ -1,7 +1,9 @@
 # 이우진 의견과 PRD 반영 대조
 
+> 보존된 설계 초안입니다. 본문의 화면 ID·필수 기능·API·정책 수치·자동 마감은 미채택일 수 있습니다. 활성 기준은 문서 저장소의 docs/product-scope.md와 docs/pending-decisions.md를 따르며 새 계약으로 사용하지 않습니다.
+
 **이전 설계 참고자료** — 새 개발팀의 확정 계약이나 새 코드의 실행 결과가 아닙니다.
-최신 범위는 [개발 인계 기준](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-docs/blob/main/docs/product-scope.md)을 우선합니다. 관리자 웹은 제외하며 이전 시제품 코드는 이관하지 않습니다.
+최신 범위는 [개발 인계 기준](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-docs/blob/main/docs/product-scope.md)을 우선합니다. 이전 시제품 코드는 이관하지 않습니다. 관리자 웹의 현재 범위는 공간 검수·승인·보완 요청이며 과거의 전체 관리자 기능군을 승인한 것은 아닙니다.
 
 대조일: 2026-10-16. 대상: [다시 시흥 기능 논의사항 목록](https://app.notion.com/p/3ed53450c35a8072aa75ddcd0a048fdb)의 `의견1(우진)` 열과 현재 v0.2 PRD 4종. 문서의 열 이름과 사용자 설명에 근거한 작성자 구분이며 블록별 편집 이력을 검증한 것은 아니다. 연결 페이지의 본문 전체를 읽었으며 다른 노션 문서 전체를 조사한 결과는 아니다.
 
