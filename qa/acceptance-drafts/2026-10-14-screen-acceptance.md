@@ -5,9 +5,9 @@
 
 - **문서 버전**: v1.5.0 (Legacy criteria reconciled to ADR 0007)
 - **작성일**: 2026-10-15
-- **담당**: T5 (feat/qa)
+- **담당**: QA 담당 (feat/qa)
 - **상태**: 구현 전 사전 인수 기준 (Pre-implementation Plan / Specification)
-- **목적**: 2단계 착수 전, Notion 21개 기능(F01~F21)과 39개 화면(Android 28개, Admin Web 11개) 간의 검증 기준 및 T2 API 계약(/v1)에 일치하는 기계 검증 규칙을 확립한다.
+- **목적**: 2단계 착수 전, Notion 21개 기능(F01~F21)과 39개 화면(Android 28개, Admin Web 11개) 간의 검증 기준 및 백엔드 담당 API 계약(/v1)에 일치하는 기계 검증 규칙을 확립한다.
 
 ---
 
@@ -76,29 +76,29 @@
 
 ### 3.1 Notion F01~F21 기준 핵심 화면 인수 매핑
 
-| 기능 ID | 대상 화면 ID                       | 사전 조건 (Given)            | 실행 행동 (When)                                                      | 기대 결과 (Then)                                                | 정책/계약 상태              |
-| :------ | :--------------------------------- | :--------------------------- | :-------------------------------------------------------------------- | :-------------------------------------------------------------- | :-------------------------- |
-| **F01** | SCN-COM-01, SCN-ADM-04             | 신규 등록 또는 로그인 이용자 | 신규: `/v1/auth/registration/verify`, 로그인: `/v1/auth/login/verify` | 불투명 세션 토큰 안전 발급, 비밀번호 평문 미저장                | 정책 초안 (T6 검토 대기)    |
-| **F02** | SCN-COM-01, SCN-COM-03             | 일반 USER 권한 세션          | 관리자 전용 또는 타인 자원 API 호출                                   | 서버 403 Forbidden 반환 및 권한 거부 안내 화면 표출             | 확정 (RBAC/BOLA 차단)       |
-| **F03** | SCN-COM-02, SCN-ADM-11             | 탈퇴 요청 인증 회원          | `POST /v1/me/withdrawal` 탈퇴 사유 제출                               | 세션 즉시 만료, 30일 이내 PII 영구 파기 스케줄 등록             | 정책 초안 (ADR 대기)        |
-| **F04** | SCN-PRV-01, SCN-PRV-04             | 공간 소유 PROVIDER           | `POST /v1/provider/spaces` 공간 등록                                  | 초기 `DRAFT` 상태 저장(미검수), 제출 시 비로소 `PENDING_REVIEW` | 확정 (DRAFT 생성)           |
-| **F05** | SCN-PRV-02, SCN-ADM-05             | 공간 소유 PROVIDER           | `POST /v1/provider/spaces/{spaceId}/hide` 호출                        | 공개 목록/지도에서 즉시 제외, 기존 체결된 예약 일정 보존        | 확정 (공개 제어)            |
-| **F06** | SCN-ADM-03, SCN-PRV-06             | 검수 권한 ADMIN              | `POST /v1/admin/spaces/{spaceId}/publication-decisions`               | 공간 상태 `PUBLISHED` 전이 및 공개 탐색 엔드포인트 노출 허용    | Pending (검수방식)          |
-| **F07** | SCN-USR-02                         | 위치 권한 선택적 허용        | `GET /v1/spaces` 지도 뷰포트 탐색                                     | 승인된 공간 마커 표출, 서비스 외 bbox 요청 시 빈 목록 반환      | Pending (지도SDK)           |
-| **F08** | SCN-USR-01                         | 홈 화면 진입 사용자          | `GET /v1/spaces` 다면 조건 필터 적용                                  | 조건 일치 목록 표시, 0건 시 빈 상태(Empty) 및 초기화 버튼       | Pending (지역범위)          |
-| **F09** | SCN-USR-01                         | 홈 화면 진입 사용자          | `GET /v1/recommendations` 테마 칩 선택                                | 명시적 태그 일치 추천 공간 목록 표출 (임의 AI 매칭 배제)        | 확정 (태그 추천)            |
-| **F10** | SCN-USR-03, SCN-USR-11             | 승인 공간 상세 진입          | `PUT /v1/me/favorites/{spaceId}` 찜 토글                              | 북마크 상태 실시간 반영, 비공개 공간 조회 시 404 Not Found      | 확정 (스크랩)               |
-| **F11** | SCN-USR-04, SCN-USR-10             | 가용 일정 확인 사용자        | `POST /v1/applications` 신청서 제출                                   | 신청서 `SUBMITTED` 등록(점유 미생성), 멱등키 중복 제출 방지     | 확정 (이용 신청)            |
-| **F12** | SCN-USR-04                         | 가격 협의 가능 공간 신청     | `POST /v1/applications/{id}/offers` 제안가 입력                       | 양수 금액 검증 통과, 제공자 신청 검토에 제안가 전달             | 확정 (가격 제안)            |
-| **F13** | SCN-PRV-03, SCN-PRV-05             | 신청 접수된 PROVIDER         | `POST /v1/applications/{id}/decision` 거절 사유                       | 상태 `REJECTED` 전이 (제출 시 점유 미생성이므로 해제 불필요)    | 확정 (신청 거절)            |
-| **F14** | SCN-USR-04, SCN-PRV-03             | 동일 일정 다수 신청 접수     | PROVIDER가 1건 `APPROVE` 결정                                         | 트랜잭션 락 및 UNIQUE 점유로 동일 일정 중복 확정 원천 차단      | 확정 (중복 차단)            |
-| **F15** | SCN-USR-05, SCN-ADM-10             | 이용 확정된 신청 건          | `GET /v1/applications/{id}` 확정 내역 조회                            | 승인 타임라인 표출 (취소 시 일정 재개방 여부는 Pending 유지)    | 확정 / Pending (취소재개방) |
-| **F16** | SCN-USR-06, SCN-COM-06             | 신청/승인 당사자 2인         | `POST /v1/conversations/{id}/messages` 전송                           | 당사자 외 접근 차단(403), HTTP 기반 메시지 전송 및 XSS 방지     | 확정 (1:1 소통)             |
-| **F17** | SCN-USR-07, SCN-USR-12, 13         | 인증된 커뮤니티 이용자       | `POST /v1/posts` 작성 및 수정/삭제                                    | 작성자 본인만 수정/삭제 허용, 본문 내 개인 연락처 주의 안내     | 확정 (커뮤니티)             |
-| **F18** | SCN-USR-08, SCN-USR-14, 15         | 퇴거/이전 예정 상인          | `POST /v1/market-items` 매물 등록                                     | 직거래 안내 표시 (전자결제/에스크로 배제 원칙 준수)             | 확정 (집기 마켓)            |
-| **F19** | SCN-COM-04                         | 이용 승인 및 완료자          | `POST /v1/applications/{id}/activity-photos`                          | 승인 후 BEFORE / 완료 후 AFTER 분리 등록, 파일당 10MiB 제한     | 정책 초안 (시점분리)        |
-| **F20** | SCN-USR-09                         | 실제 완료(`COMPLETED`) 회원  | `POST /v1/reviews` 별점/후기 작성                                     | 실이용자 1회 작성 허용, 미완료자 작성 시도시 403 차단           | 확정 (이용 후기)            |
-| **F21** | SCN-COM-07, SCN-ADM-01, 02, 07, 08 | 신고 접수 및 운영 관리자     | 신고 접수 / 사건 심사 / 제재 집행                                     | 접수 영수증 발급, 사건별 심사 분리, 정지 제재 시에만 세션 만료  | 확정 (통합 운영)            |
+| 기능 ID | 대상 화면 ID                       | 사전 조건 (Given)            | 실행 행동 (When)                                                      | 기대 결과 (Then)                                                | 정책/계약 상태                  |
+| :------ | :--------------------------------- | :--------------------------- | :-------------------------------------------------------------------- | :-------------------------------------------------------------- | :------------------------------ |
+| **F01** | SCN-COM-01, SCN-ADM-04             | 신규 등록 또는 로그인 이용자 | 신규: `/v1/auth/registration/verify`, 로그인: `/v1/auth/login/verify` | 불투명 세션 토큰 안전 발급, 비밀번호 평문 미저장                | 정책 초안 (검토 담당 검토 대기) |
+| **F02** | SCN-COM-01, SCN-COM-03             | 일반 USER 권한 세션          | 관리자 전용 또는 타인 자원 API 호출                                   | 서버 403 Forbidden 반환 및 권한 거부 안내 화면 표출             | 확정 (RBAC/BOLA 차단)           |
+| **F03** | SCN-COM-02, SCN-ADM-11             | 탈퇴 요청 인증 회원          | `POST /v1/me/withdrawal` 탈퇴 사유 제출                               | 세션 즉시 만료, 30일 이내 PII 영구 파기 스케줄 등록             | 정책 초안 (ADR 대기)            |
+| **F04** | SCN-PRV-01, SCN-PRV-04             | 공간 소유 PROVIDER           | `POST /v1/provider/spaces` 공간 등록                                  | 초기 `DRAFT` 상태 저장(미검수), 제출 시 비로소 `PENDING_REVIEW` | 확정 (DRAFT 생성)               |
+| **F05** | SCN-PRV-02, SCN-ADM-05             | 공간 소유 PROVIDER           | `POST /v1/provider/spaces/{spaceId}/hide` 호출                        | 공개 목록/지도에서 즉시 제외, 기존 체결된 예약 일정 보존        | 확정 (공개 제어)                |
+| **F06** | SCN-ADM-03, SCN-PRV-06             | 검수 권한 ADMIN              | `POST /v1/admin/spaces/{spaceId}/publication-decisions`               | 공간 상태 `PUBLISHED` 전이 및 공개 탐색 엔드포인트 노출 허용    | Pending (검수방식)              |
+| **F07** | SCN-USR-02                         | 위치 권한 선택적 허용        | `GET /v1/spaces` 지도 뷰포트 탐색                                     | 승인된 공간 마커 표출, 서비스 외 bbox 요청 시 빈 목록 반환      | Pending (지도SDK)               |
+| **F08** | SCN-USR-01                         | 홈 화면 진입 사용자          | `GET /v1/spaces` 다면 조건 필터 적용                                  | 조건 일치 목록 표시, 0건 시 빈 상태(Empty) 및 초기화 버튼       | Pending (지역범위)              |
+| **F09** | SCN-USR-01                         | 홈 화면 진입 사용자          | `GET /v1/recommendations` 테마 칩 선택                                | 명시적 태그 일치 추천 공간 목록 표출 (임의 AI 매칭 배제)        | 확정 (태그 추천)                |
+| **F10** | SCN-USR-03, SCN-USR-11             | 승인 공간 상세 진입          | `PUT /v1/me/favorites/{spaceId}` 찜 토글                              | 북마크 상태 실시간 반영, 비공개 공간 조회 시 404 Not Found      | 확정 (스크랩)                   |
+| **F11** | SCN-USR-04, SCN-USR-10             | 가용 일정 확인 사용자        | `POST /v1/applications` 신청서 제출                                   | 신청서 `SUBMITTED` 등록(점유 미생성), 멱등키 중복 제출 방지     | 확정 (이용 신청)                |
+| **F12** | SCN-USR-04                         | 가격 협의 가능 공간 신청     | `POST /v1/applications/{id}/offers` 제안가 입력                       | 양수 금액 검증 통과, 제공자 신청 검토에 제안가 전달             | 확정 (가격 제안)                |
+| **F13** | SCN-PRV-03, SCN-PRV-05             | 신청 접수된 PROVIDER         | `POST /v1/applications/{id}/decision` 거절 사유                       | 상태 `REJECTED` 전이 (제출 시 점유 미생성이므로 해제 불필요)    | 확정 (신청 거절)                |
+| **F14** | SCN-USR-04, SCN-PRV-03             | 동일 일정 다수 신청 접수     | PROVIDER가 1건 `APPROVE` 결정                                         | 트랜잭션 락 및 UNIQUE 점유로 동일 일정 중복 확정 원천 차단      | 확정 (중복 차단)                |
+| **F15** | SCN-USR-05, SCN-ADM-10             | 이용 확정된 신청 건          | `GET /v1/applications/{id}` 확정 내역 조회                            | 승인 타임라인 표출 (취소 시 일정 재개방 여부는 Pending 유지)    | 확정 / Pending (취소재개방)     |
+| **F16** | SCN-USR-06, SCN-COM-06             | 신청/승인 당사자 2인         | `POST /v1/conversations/{id}/messages` 전송                           | 당사자 외 접근 차단(403), HTTP 기반 메시지 전송 및 XSS 방지     | 확정 (1:1 소통)                 |
+| **F17** | SCN-USR-07, SCN-USR-12, 13         | 인증된 커뮤니티 이용자       | `POST /v1/posts` 작성 및 수정/삭제                                    | 작성자 본인만 수정/삭제 허용, 본문 내 개인 연락처 주의 안내     | 확정 (커뮤니티)                 |
+| **F18** | SCN-USR-08, SCN-USR-14, 15         | 퇴거/이전 예정 상인          | `POST /v1/market-items` 매물 등록                                     | 직거래 안내 표시 (전자결제/에스크로 배제 원칙 준수)             | 확정 (집기 마켓)                |
+| **F19** | SCN-COM-04                         | 이용 승인 및 완료자          | `POST /v1/applications/{id}/activity-photos`                          | 승인 후 BEFORE / 완료 후 AFTER 분리 등록, 파일당 10MiB 제한     | 정책 초안 (시점분리)            |
+| **F20** | SCN-USR-09                         | 실제 완료(`COMPLETED`) 회원  | `POST /v1/reviews` 별점/후기 작성                                     | 실이용자 1회 작성 허용, 미완료자 작성 시도시 403 차단           | 확정 (이용 후기)                |
+| **F21** | SCN-COM-07, SCN-ADM-01, 02, 07, 08 | 신고 접수 및 운영 관리자     | 신고 접수 / 사건 심사 / 제재 집행                                     | 접수 영수증 발급, 사건별 심사 분리, 정지 제재 시에만 세션 만료  | 확정 (통합 운영)                |
 
 ### 3.2 39개 화면 확장 커버리지 및 비공개 증빙 격리 검증
 
@@ -152,5 +152,5 @@
 
 - **시연 완수 신뢰성 목표**: 핵심 사용자/제공자 시연 시나리오 10종(탐색, 상세, 신청, 제안, 승인, 중복차단, 확정통보, 소통, 아카이빙, 후기) 10회 수행 시 9건 이상 정상 완료 (성공률 90% 이상을 품질 기준 목표로 설정).
 - **동시성 무결성 목표**: 동일 일정에 대한 10회 동시 승인 시도 환경에서 중복 확정(Double Commit) 발생 0건 달성.
-- **격리 검증 환경**: T7이 준비한 로컬 격리 PostgreSQL 인스턴스(`jdbc:postgresql://127.0.0.1:54272/dasi_siheung_test`, `docs/infra/2026-10-14-test-database.md`)를 활용하여 실제 트랜잭션 롤백 및 동시성 락을 재현 검증한다.
+- **격리 검증 환경**: 인프라 담당이 준비한 로컬 격리 PostgreSQL 인스턴스(`jdbc:postgresql://127.0.0.1:54272/dasi_siheung_test`, `docs/infra/2026-10-14-test-database.md`)를 활용하여 실제 트랜잭션 롤백 및 동시성 락을 재현 검증한다.
 - **명세 행 수 자체 검증**: 본 명세서는 요청 기준(120~200행)을 충족하도록 정밀 계측 및 검증 완료됨.

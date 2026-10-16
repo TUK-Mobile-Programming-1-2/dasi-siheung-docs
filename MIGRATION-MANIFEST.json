@@ -14,7 +14,7 @@
       "source": "docs/project/requirements.md",
       "destination": "reference/project/requirements.md",
       "sourceSha256": "6dddf2ca6bb28cf345b9e862068247452a38c9ee991048698b031f849c21f335",
-      "sha256": "fa902a5c5bcfa44d4446e5f5e4cf5200a6a24bc64ef76f1557e01e8753cb1622",
+      "sha256": "60ebe48a381a8781494b9558bbcd3e0495abc0b95c2ee896bf596f216925ebbc",
       "sourceBranchSnapshot": "working-tree-reference",
       "transformed": true
     },
@@ -22,7 +22,7 @@
       "source": "docs/project/scope.md",
       "destination": "reference/project/scope.md",
       "sourceSha256": "caa2d1d5ca17035575dabf7a00c1e2d61a0acd65a475170901ca952ebb149910",
-      "sha256": "fd93b54c7118762aaa4aba1282d0cda96d9beb9246f01003a000be78d1d48902",
+      "sha256": "7c1ec10f63b3c7ce1c30eefaba201f438472aa57a38a3a86b49ad63a6f62fb34",
       "sourceBranchSnapshot": "working-tree-reference",
       "transformed": true
     },
@@ -30,7 +30,7 @@
       "source": "docs/project/PRD.md",
       "destination": "reference/project/PRD.md",
       "sourceSha256": "a9b59b4e666232e6568d20d8271be659069a8e4cf1be54236152607c0c7017f8",
-      "sha256": "179dde2383d21853eb353da1e1e19f2b7966441aca82e9b08337cddacb177319",
+      "sha256": "4ae840f027226ff10453823f68d1170e9f35ceee8051a0c08acfd16b7304c5ff",
       "sourceBranchSnapshot": "working-tree-reference",
       "transformed": true
     },
@@ -38,7 +38,7 @@
       "source": "docs/project/screens-android.md",
       "destination": "reference/project/screens-android.md",
       "sourceSha256": "866614bc49a7fb982d8b73fd010c63e767851b382321b5cb6560dc89c840ec19",
-      "sha256": "2bb48bd17967bacd2eb81922e043d38014776592818dd395ae98b5e2899d7c24",
+      "sha256": "b40cc40af9b139be4e220413ee8396e20539406ccdea72f168a096ed9846482a",
       "sourceBranchSnapshot": "working-tree-reference",
       "transformed": true
     },
@@ -46,7 +46,7 @@
       "source": "docs/project/2026-10-15-team-development.md",
       "destination": "reference/project/2026-10-15-team-development.md",
       "sourceSha256": "4fd424dd75f013a4fbe10442824bed82feb2a35fc2a5c0c50597985d0b201efe",
-      "sha256": "385792b620efe6f457341aeb7643e7a2d281863a1e06ae3f7467dde8b333e915",
+      "sha256": "784075b8299b41dd103337b83b77faea3590fea028abebfe39e592a61eded4ee",
       "sourceBranchSnapshot": "working-tree-reference",
       "transformed": true
     },
@@ -54,7 +54,7 @@
       "source": "docs/project/2026-10-14-presentation-source.md",
       "destination": "reference/project/2026-10-14-presentation-source.md",
       "sourceSha256": "240312999d8cbf4ca396658adb058fa35232cf9a5faae85fd54c445c11bd2629",
-      "sha256": "59134746671002c2f8a2104c58173828ab9af580851ee1b9dcdd0a7e649991c0",
+      "sha256": "bbd6108d9938192a1eecbac05dfd18664ba32618b9b5a8600d8183f8ceed26bf",
       "sourceBranchSnapshot": "working-tree-reference",
       "transformed": true
     },
@@ -62,7 +62,7 @@
       "source": "docs/project/2026-10-04-notion-discussion-source.md",
       "destination": "reference/project/2026-10-04-notion-discussion-source.md",
       "sourceSha256": "ff4ab34b8cc3bde77494a7a5bf251471f05e2a2cdc17557cf0d486a26311dc58",
-      "sha256": "738b6e2d4e9045085256bd2345261f0140be9c76b7deda2ad7947ba928bfde01",
+      "sha256": "3eb5cf37aade529be91f49bb527ab2e17498471c97b0926154f67f6dd78b271f",
       "sourceBranchSnapshot": "working-tree-reference",
       "transformed": true
     },
@@ -70,7 +70,7 @@
       "source": "docs/project/2026-10-04-big-feature-discussion-source.md",
       "destination": "reference/project/2026-10-04-big-feature-discussion-source.md",
       "sourceSha256": "b457aa311e9995d857baa01c7497dbaa9d7690cca6840b25133731ec875a7589",
-      "sha256": "41a0dff02f4ae202d93335998550417790ab814bb37ed8234e932a43b946728b",
+      "sha256": "a55c1b468164a9ac5b2a4df61970da9e89cac90fc2ec4158c00e8b77d2af7475",
       "sourceBranchSnapshot": "working-tree-reference",
       "transformed": true
     },
@@ -78,7 +78,7 @@
       "source": "docs/project/spacecloud-prd-2026-10-16/functional_prd.md",
       "destination": "reference/prd-2026-10-16/functional_prd.md",
       "sourceSha256": "87807333bbc858b6fcebe78b26ee12fad3fc44314a0920f78745fc04a8e76747",
-      "sha256": "b6d3bcd3170cf42c9696e336cf0082ecb304c80d6a932af630558319410b69b4",
+      "sha256": "7d63cf16d500f358fc618b6c551f672d6b05a59cd0e19661c29f3468b68f4ea8",
       "sourceBranchSnapshot": "working-tree-reference",
       "transformed": true
     },
@@ -94,7 +94,7 @@
       "source": "docs/project/spacecloud-prd-2026-10-16/design_prd.md",
       "destination": "reference/prd-2026-10-16/design_prd.md",
       "sourceSha256": "46b348c4aee510ca12ec67397271d45d2e40c0ec4858f5c9b776f4b9e12534ed",
-      "sha256": "1bfe8c68d73ef6a1b3476344ca38459e5f9b1b7555b8b074232bf65739359204",
+      "sha256": "cec0655782c27f926aa0bd8af711a1de24910e15b4e2e79b0179ed79e7e4e55e",
       "sourceBranchSnapshot": "working-tree-reference",
       "transformed": true
     },
@@ -126,7 +126,7 @@
       "source": "docs/decisions/0007-phone-and-password-authentication.md",
       "destination": "reference/decisions/0007-phone-and-password-authentication.md",
       "sourceSha256": "13e4455406e2cbc035ed1f99949d1b0363bde554e218e9ceda4d74319b682b3f",
-      "sha256": "4fb7a6cffbf8a5ea15fbdfc4434c07766e8ab8b66cb25cfa97de22aa16e0b959",
+      "sha256": "05ac716227562ed4e1d6de2a49fb4b654db992439f397d8d891a4cf5e1451d07",
       "sourceBranchSnapshot": "working-tree-reference",
       "transformed": true
     },
@@ -142,7 +142,7 @@
       "source": "feat-design/docs/screens/2026-10-16-screen-design-spec.md",
       "destination": "design/screens/2026-10-16-screen-design-spec.md",
       "sourceSha256": "2f8b651a4d4bd025d7c49aeff116602c26b952c8f6cd6268eefb0b2321173df0",
-      "sha256": "14699f925be69b41cb42f18a9b48782ccc3f76ff040e705998f2728e5fc1caf8",
+      "sha256": "910eb34d2e2d2b40f59fb036320b37789c2f7bbebbda8529d5fa001adad6e612",
       "sourceBranchSnapshot": "working-tree-reference",
       "transformed": true,
       "consolidatedFrom": "dasi-siheung-design"
@@ -151,7 +151,7 @@
       "source": "feat-design/docs/screens/2026-10-16-screen-flow.md",
       "destination": "design/screens/2026-10-16-screen-flow.md",
       "sourceSha256": "63aed9306a139f158eac3e63c1579a4fb476d8a76f12c608f9c451d70b2aeec1",
-      "sha256": "a08272351a9acd66a43e257f9d2a4abac369f6fd405ebb0d8145b9316344944f",
+      "sha256": "397c45e9cce147f89eb3a6c24717724f7e7ab20f0ed8c655b5f6ec5c9647a80b",
       "sourceBranchSnapshot": "working-tree-reference",
       "transformed": true,
       "consolidatedFrom": "dasi-siheung-design"
@@ -160,7 +160,7 @@
       "source": "feat-design/docs/screens/2026-10-16-wireframe-handoff.md",
       "destination": "design/screens/2026-10-16-wireframe-handoff.md",
       "sourceSha256": "1d99e49e085d4fd55f6cdfa7a0581a025a2dcfb73555048d02741584b3bc50e4",
-      "sha256": "978dc270cee88698a9781fa21af0b90804a3f6114d7a78211809ef62a1741a8d",
+      "sha256": "2b7259345451e2038887f6aeb191a3e45280287c5cdedb5ef04375c5fa2c4f41",
       "sourceBranchSnapshot": "working-tree-reference",
       "transformed": true,
       "consolidatedFrom": "dasi-siheung-design"
@@ -178,7 +178,7 @@
       "source": "feat-design/docs/screens/screen-list.md",
       "destination": "design/screens/screen-list.md",
       "sourceSha256": "41d4274876b5b438ca74886b622e7f176d663b17c4fca6e63b75b0aff731f66b",
-      "sha256": "0b1f0dfc828be6b8fcd61d1d1540e9ad4341cb1bf3d15dacd76bdd35994a6650",
+      "sha256": "dfa96c965ac108adf5e07a65de45163f2370c937787b727ff1ca3b6c75b5973f",
       "sourceBranchSnapshot": "working-tree-reference",
       "transformed": true,
       "consolidatedFrom": "dasi-siheung-design"
@@ -196,7 +196,7 @@
       "source": "feat-design/docs/design-tokens/design-system.md",
       "destination": "design/tokens/design-system.md",
       "sourceSha256": "8a6388b9c8e1eadd0c963ffa8dda9722f6469a54b236528c8eb0ecd2460585a3",
-      "sha256": "353dc7ccb735089fb105f0390f59137fbf3cf405c4b0b3051b15fe70debe692d",
+      "sha256": "48e88671e45404d4c0d9031fb929d44876ef26fb2d6227c873b087653bdb1544",
       "sourceBranchSnapshot": "working-tree-reference",
       "transformed": true,
       "consolidatedFrom": "dasi-siheung-design"
@@ -223,7 +223,7 @@
       "source": "feat-design/design/prd/2026-10-16/design_prd.md",
       "destination": "design/prd/2026-10-16/design_prd.md",
       "sourceSha256": "46b348c4aee510ca12ec67397271d45d2e40c0ec4858f5c9b776f4b9e12534ed",
-      "sha256": "1bfe8c68d73ef6a1b3476344ca38459e5f9b1b7555b8b074232bf65739359204",
+      "sha256": "cec0655782c27f926aa0bd8af711a1de24910e15b4e2e79b0179ed79e7e4e55e",
       "sourceBranchSnapshot": "working-tree-reference",
       "transformed": true,
       "consolidatedFrom": "dasi-siheung-design"
@@ -232,7 +232,7 @@
       "source": "feat-design/design/prd/2026-10-16/functional_prd.md",
       "destination": "design/prd/2026-10-16/functional_prd.md",
       "sourceSha256": "87807333bbc858b6fcebe78b26ee12fad3fc44314a0920f78745fc04a8e76747",
-      "sha256": "b6d3bcd3170cf42c9696e336cf0082ecb304c80d6a932af630558319410b69b4",
+      "sha256": "7d63cf16d500f358fc618b6c551f672d6b05a59cd0e19661c29f3468b68f4ea8",
       "sourceBranchSnapshot": "working-tree-reference",
       "transformed": true,
       "consolidatedFrom": "dasi-siheung-design"
@@ -268,7 +268,7 @@
       "source": "feat-design/design/prd/decisions/0007-phone-and-password-authentication.md",
       "destination": "design/prd/decisions/0007-phone-and-password-authentication.md",
       "sourceSha256": "13e4455406e2cbc035ed1f99949d1b0363bde554e218e9ceda4d74319b682b3f",
-      "sha256": "4fb7a6cffbf8a5ea15fbdfc4434c07766e8ab8b66cb25cfa97de22aa16e0b959",
+      "sha256": "05ac716227562ed4e1d6de2a49fb4b654db992439f397d8d891a4cf5e1451d07",
       "sourceBranchSnapshot": "working-tree-reference",
       "transformed": true,
       "consolidatedFrom": "dasi-siheung-design"
@@ -277,7 +277,7 @@
       "source": "feat-design/design/prd/decisions/0008-local-mvp-implementation.md",
       "destination": "design/prd/decisions/0008-local-mvp-implementation.md",
       "sourceSha256": "dbc1fdc13c79d10654293fc258ed360f7791a1228978b0788a58e60ba9232b27",
-      "sha256": "f0e5add7051662e83d985e0474f65e95746cf9f91f5bb42c158d406ec0ae3461",
+      "sha256": "dc93112fb7faa3a002f064d474e3866fdc71f7d9d1571bf40bbf794aace6d017",
       "sourceBranchSnapshot": "working-tree-reference",
       "transformed": true,
       "consolidatedFrom": "dasi-siheung-design"
@@ -286,7 +286,7 @@
       "source": "feat-design/design/prd/project/2026-10-15-team-development.md",
       "destination": "design/prd/project/2026-10-15-team-development.md",
       "sourceSha256": "4fd424dd75f013a4fbe10442824bed82feb2a35fc2a5c0c50597985d0b201efe",
-      "sha256": "385792b620efe6f457341aeb7643e7a2d281863a1e06ae3f7467dde8b333e915",
+      "sha256": "784075b8299b41dd103337b83b77faea3590fea028abebfe39e592a61eded4ee",
       "sourceBranchSnapshot": "working-tree-reference",
       "transformed": true,
       "consolidatedFrom": "dasi-siheung-design"
@@ -295,7 +295,7 @@
       "source": "feat-design/design/prd/spacecloud-reference-2026-10-16/analysis.md",
       "destination": "design/prd/spacecloud-reference-2026-10-16/analysis.md",
       "sourceSha256": "379e66834b145ad2dec6fd1c42fb309c4cfda8f71bd196659029bca3e1675701",
-      "sha256": "813472cfb314ea6413af5f38650b23e6fd8651bd5e333c7375f482eade838641",
+      "sha256": "cc72d3dcbb58b94e4b619e8da6184e3035857487a17e878eee63841d7a02bece",
       "sourceBranchSnapshot": "working-tree-reference",
       "transformed": true,
       "consolidatedFrom": "dasi-siheung-design"
@@ -367,7 +367,7 @@
       "source": "feat-design/design/rea-evidence-selective/manifest.md",
       "destination": "design/rea-evidence-selective/manifest.md",
       "sourceSha256": "38d1d8cfdee9629d1f9c2dbdc110a448cfe9dacaa188c0f4cff584b636220bab",
-      "sha256": "6e0cd1d508df9c92cf531c85577ec3d507e1c646f8589ce8ce128ca1ea2928c0",
+      "sha256": "b45f634d79432b2b07d82ecdb0c169787d5fbd56da0b7a8c993aa396350f8907",
       "sourceBranchSnapshot": "working-tree-reference",
       "transformed": true,
       "consolidatedFrom": "dasi-siheung-design"
@@ -493,7 +493,7 @@
       "source": "feat-qa/docs/qa/adr0007-acceptance.md",
       "destination": "qa/acceptance-drafts/adr0007-acceptance.md",
       "sourceSha256": "69f029941ca900adeb1097e63f65b32e58e93894198c56a3496870420f1d7c10",
-      "sha256": "82c92789271929a3b97653e4b36577cfcb861c25e1e9da83cc265829d2bce036",
+      "sha256": "1a48364b289904891014ff464e907fcdcf0cc9ddf1a6218b8bf96d666a5ce43e",
       "sourceBranchSnapshot": "working-tree-reference",
       "transformed": true,
       "consolidatedFrom": "dasi-siheung-qa"
@@ -502,7 +502,7 @@
       "source": "feat-qa/docs/qa/2026-10-14-screen-acceptance.md",
       "destination": "qa/acceptance-drafts/2026-10-14-screen-acceptance.md",
       "sourceSha256": "b62fc80adda4aa09e78fb281f41e6f2b206872cd17f38bb41e7cf282a0e9597b",
-      "sha256": "d46526f34f4ecdaad8f9ffb8c6cb4ad5103753376b103e87dc366ad6f03995fd",
+      "sha256": "1190eecb76bab647e05688622889cad7047b0228f66f5972b22737fdbd885809",
       "sourceBranchSnapshot": "working-tree-reference",
       "transformed": true,
       "consolidatedFrom": "dasi-siheung-qa"
@@ -511,7 +511,7 @@
       "source": "feat-qa/docs/qa/verification-matrix.md",
       "destination": "qa/acceptance-drafts/verification-matrix.md",
       "sourceSha256": "386519050d66ae9e05ee1ca238bd6d8a342ad0df17a298f7d3b95ef3a6744493",
-      "sha256": "a922eb606555e3c7433647ec1245d3c62a02188a34615a13ba4d48fa71f932b0",
+      "sha256": "d2119b4d7e31e6202cab69e037b81710a12befed94c3ddcfe713e9fd2e31e977",
       "sourceBranchSnapshot": "working-tree-reference",
       "transformed": true,
       "consolidatedFrom": "dasi-siheung-qa"
@@ -520,7 +520,7 @@
       "source": "feat-qa/docs/qa/traceability-matrix.md",
       "destination": "qa/acceptance-drafts/traceability-matrix.md",
       "sourceSha256": "a8bd1a96d112ef3e8d479c214fcb2835cfd28f909e6b6e334a7bce46b75be109",
-      "sha256": "56cab51075f417e0f32707c70076df73f03857110cc916c3e48075533b181e16",
+      "sha256": "75ba28ca89066d04191eb10705b3badd5bd5f4eccbfc60e61437ac64f528d6a4",
       "sourceBranchSnapshot": "working-tree-reference",
       "transformed": true,
       "consolidatedFrom": "dasi-siheung-qa"
@@ -529,7 +529,7 @@
       "source": "feat-qa/docs/qa/test-execution-strategy.md",
       "destination": "qa/acceptance-drafts/test-execution-strategy.md",
       "sourceSha256": "05789e7fdced79240d9891db3ea673771c1305f1d0189c51a0853b68d93d6009",
-      "sha256": "3a54127cbbfcbb8ab5552a2db5e423a35e5cce950d2986a374bef49712f94dd2",
+      "sha256": "d10a945fa7439a4a65f6dfdb5f2c7f21514a71c014ffd739abd0a5dd6ff9d77c",
       "sourceBranchSnapshot": "working-tree-reference",
       "transformed": true,
       "consolidatedFrom": "dasi-siheung-qa"
@@ -538,10 +538,11 @@
       "source": "feat-qa/docs/qa/legacy-reconciliation.md",
       "destination": "qa/acceptance-drafts/legacy-reconciliation.md",
       "sourceSha256": "9e3a4c44967a1b296d5bf702c2430609fa48268dfd9fadcddb8c8d904e2937bc",
-      "sha256": "5f52f650f7290f4c6235af5f0e96455a05bb3ed61f931a6be30a6dcb5ec90258",
+      "sha256": "2a3b3659daa3384b6e9ff655cb7e1cffe83e8cecde074a0de4ef1c2310a903e4",
       "sourceBranchSnapshot": "working-tree-reference",
       "transformed": true,
       "consolidatedFrom": "dasi-siheung-qa"
     }
-  ]
+  ],
+  "notes": "기존 문서의 내부 AI 팀 표기는 이해 가능한 역할명으로 정리했습니다. source는 출처 추적용 이전 경로이고 새 팀의 역할이나 브랜치가 아닙니다."
 }

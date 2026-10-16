@@ -34,7 +34,7 @@
    - 공간 이용이 실제 완료된(`COMPLETED`, 관리자/제공자 확인) 신청 건에 대해서만 1회 작성 가능합니다.
 7. **클라이언트 범위 한정**:
    - Android 앱은 공통 7종(`SCN-COM-01~07`), 이용자 15종(`SCN-USR-01~15`), 제공자 6종(`SCN-PRV-01~06`) 총 **28개 고유 SCN 화면**으로 한정됩니다.
-   - 관리자 웹(`SCN-ADM-01~11`)은 운영자 전용 React 웹(T8 담당) 영역이며 Android 앱 내부에는 일체 탑재하지 않습니다.
+   - 관리자 웹(`SCN-ADM-01~11`)은 운영자 전용 React 웹(이전 웹 담당 담당) 영역이며 Android 앱 내부에는 일체 탑재하지 않습니다.
 
 ---
 
@@ -87,7 +87,7 @@
   - _Error_: 인증 실패("휴대폰 번호 또는 인증번호가 올바르지 않습니다." - ADR 0007 계정 열거 방지 일반화 오류), 재전송 쿨다운 제한, 계정 중복, 비밀번호 불일치.
   - _Processing_: 인증 진행 중 클라이언트 중복 탭 억제 잠금.
 - **Back 동작**: 이전 입력 단계로 복귀. 보호 행동에서 유입된 경우 인증 성공 시 원래 대상(spaceId/action)으로 복귀.
-- **API 의존성**: `[제안 / T2 계약 대기]` `/auth/otp/send`, `/auth/otp/verify`, `/auth/login/phone`, `/auth/login/password`, `/auth/signup` (기본 OpenAPI 계약: `/auth/login/options`, `/auth/login/verify` 와 정합 조정 대기).
+- **API 의존성**: `[제안 / 백엔드 담당 계약 대기]` `/auth/otp/send`, `/auth/otp/verify`, `/auth/login/phone`, `/auth/login/password`, `/auth/signup` (기본 OpenAPI 계약: `/auth/login/options`, `/auth/login/verify` 와 정합 조정 대기).
 - **Pending 정책 주기**: OTP 재전송 대기시간 및 일일 발송 한도는 운영 정책 계약 수신 전까지 예시 제안값으로 취급하며 서버 응답에 따라 표시합니다.
 
 ### SCN-COM-02: 보안 생명주기 및 계정 관리 (Security & Account)
@@ -99,7 +99,7 @@
   - _Content_: 계정 정보 및 보안 항목 표출.
   - _Processing_: 탈퇴/변경 처리 중(즉시 세션 폐기 및 앱 캐시 삭제).
   - _Error_: 현재 비밀번호 불일치.
-- **API 의존성**: `[제안 / T2 계약 대기]` `/account/me`, `/account/password`, `/account/sessions`, `/account/withdraw`.
+- **API 의존성**: `[제안 / 백엔드 담당 계약 대기]` `/account/me`, `/account/password`, `/account/sessions`, `/account/withdraw`.
 - **Pending 정책 주기**: 탈퇴 후 데이터 보관/파기 유예 기간(식별자 30일 파일럿 보관 외 거래/분쟁 기록 보존 분리) 정책 확정 대기.
 
 ### SCN-COM-03: 권한 안내 및 접근 제한 (Access Help)
@@ -120,7 +120,7 @@
   - _Empty_: 등록된 전후 사진이 없음.
   - _Processing_: 이미지 업로드 중.
   - _Error_: 파일 규격 초과, 업로드 실패(실패 파일만 재시도 제공).
-- **API 의존성**: `[제안 / T2 계약 대기]` `/applications/{id}/photos`, `/media/presigned-url`.
+- **API 의존성**: `[제안 / 백엔드 담당 계약 대기]` `/applications/{id}/photos`, `/media/presigned-url`.
 - **Pending 정책 주기**: 업로드 가능 사진 수량 한도 및 서명 URL 유효 시간은 서버 저장소 정책 계약 확정 대기.
 
 ### SCN-COM-05: 마이페이지 (My Activity Home)
@@ -129,7 +129,7 @@
 - **필드 구성**: 프로필 요약(아이디, 가입일, 계정 역할 배지), 주요 활동 바로가기(내 신청 내역, 찜한 공간, 1:1 대화 목록, 내 신고 내역, 보안/계정 관리), 제공자 전용 메뉴(내 공간 관리, 받은 신청 검토 — PROVIDER 권한 시에만 노출), 로그아웃 버튼.
 - **행동(Actions)**: 각 하위 메뉴 진입, 로그아웃 확인 다이얼로그.
 - **화면 상태(States)**: _Content_, _Loading_, _Error_(계정 조회 실패 시 재시도).
-- **API 의존성**: `[제안 / T2 계약 대기]` `/account/me`, `/my/summary`.
+- **API 의존성**: `[제안 / 백엔드 담당 계약 대기]` `/account/me`, `/my/summary`.
 
 ### SCN-COM-06: 1:1 대화 목록 (Conversations List)
 
@@ -231,7 +231,7 @@
 - **화면 상태(States)**:
   - _Processing_: 제출 진행 중 버튼 잠금.
   - _Error_: 필수 입력 누락, 기간 역전 오류, 서버 응답 불명(네트워크 실패 시 중복 제출 방지 결과 확인 안내).
-- **API 의존성**: `[제안 / T2 계약 대기]` `/spaces/{id}/applications` (기본 OpenAPI 계약: `/applications` 매핑 검토).
+- **API 의존성**: `[제안 / 백엔드 담당 계약 대기]` `/spaces/{id}/applications` (기본 OpenAPI 계약: `/applications` 매핑 검토).
 
 ### SCN-USR-05: 신청 상세 및 진행 상태 (Application Detail)
 
@@ -258,26 +258,26 @@
   - 메시지 영역: 날짜 구분선, 송수신 말풍선, 전송 시각, 전송 상태(전송 중, 실패 시 재시도 아이콘).
   - 하단 입력바: 텍스트 입력창, 전송 버튼.
 - **행동(Actions)**: 메시지 전송, 전송 실패 재시도, 가격 제안 동의.
-- **API 의존성**: `[제안 / T2 계약 대기]` `/conversations/{id}/messages`, `/applications/{id}/price-offer` (기본 OpenAPI 계약: `/applications/{applicationId}/offers` 매핑 검토).
+- **API 의존성**: `[제안 / 백엔드 담당 계약 대기]` `/conversations/{id}/messages`, `/applications/{id}/price-offer` (기본 OpenAPI 계약: `/applications/{applicationId}/offers` 매핑 검토).
 
 ### SCN-USR-07: 동네 커뮤니티 피드 (Community Feed)
 
 - **기능 매핑**: F17
 - **핵심 구성 요소**: 지역 탭, 게시글 분류, 글 리스트, 하단 플로팅 [글쓰기] 버튼(`SCN-USR-13`).
-- **API 의존성**: `[제안 / T2 계약 대기]` `/community/posts`.
+- **API 의존성**: `[제안 / 백엔드 담당 계약 대기]` `/community/posts`.
 
 ### SCN-USR-08: 상가 집기 마켓 피드 (Equipment Market Feed)
 
 - **기능 매핑**: F18
 - **핵심 구성 요소**: 지역 필터, 카테고리 칩, 판매 상태 필터([전체], [판매중], [거래완료]), 물품 카드 2열 그리드, 하단 플로팅 [물품 등록] 버튼(`SCN-USR-15`).
-- **API 의존성**: `[제안 / T2 계약 대기]` `/market/items`.
+- **API 의존성**: `[제안 / 백엔드 담당 계약 대기]` `/market/items`.
 
 ### SCN-USR-09: 이용 후기 및 평점 작성 (Review Form)
 
 - **기능 매핑**: F20
 - **핵심 구성 요소**: 이용 완료된 공간 요약, 별점 선택기 (1~5점 터치), 후기 본문 입력창, 작성 유의사항, [후기 등록] 버튼.
 - **권한 제약**: 해당 공간의 신청 상태가 `COMPLETED`로 확인된 작성자 본인만 작성 가능 (미완료 시 403 거부).
-- **API 의존성**: `[제안 / T2 계약 대기]` `/applications/{id}/reviews`.
+- **API 의존성**: `[제안 / 백엔드 담당 계약 대기]` `/applications/{id}/reviews`.
 
 ### SCN-USR-10: 내 신청 내역 (My Applications)
 
@@ -289,31 +289,31 @@
 
 - **기능 매핑**: F10
 - **핵심 구성 요소**: 찜한 공간 수 요약, `SpaceCard` 수직 목록, 찜 해제 버튼. 비공개/삭제된 공간은 '현재 이용 불가 공간' 배지 표출.
-- **API 의존성**: `[제안 / T2 계약 대기]` `/my/favorites` (기본 OpenAPI 계약: `GET /me/favorites` 매핑 검토).
+- **API 의존성**: `[제안 / 백엔드 담당 계약 대기]` `/my/favorites` (기본 OpenAPI 계약: `GET /me/favorites` 매핑 검토).
 
 ### SCN-USR-12: 커뮤니티 상세 (Community Post Detail)
 
 - **기능 매핑**: F17
 - **핵심 구성 요소**: 글 제목, 작성자, 작성 시각, 본문, 본인 글인 경우 [수정]/[삭제], 타인 글인 경우 [신고] 액션.
-- **API 의존성**: `[제안 / T2 계약 대기]` `/community/posts/{id}` (기본 OpenAPI 계약: `GET /posts/{postId}` 매핑 검토).
+- **API 의존성**: `[제안 / 백엔드 담당 계약 대기]` `/community/posts/{id}` (기본 OpenAPI 계약: `GET /posts/{postId}` 매핑 검토).
 
 ### SCN-USR-13: 커뮤니티 글쓰기/수정 (Community Edit Form)
 
 - **기능 매핑**: F17
 - **핵심 구성 요소**: 지역 선택, 분류 선택, 제목, 본문, [등록]/[수정완료] 버튼.
-- **API 의존성**: `[제안 / T2 계약 대기]` `/community/posts` (기본 OpenAPI 계약: `POST /posts` 매핑 검토).
+- **API 의존성**: `[제안 / 백엔드 담당 계약 대기]` `/community/posts` (기본 OpenAPI 계약: `POST /posts` 매핑 검토).
 
 ### SCN-USR-14: 집기 마켓 물품 상세 (Market Item Detail)
 
 - **기능 매핑**: F18
 - **핵심 구성 요소**: 물품 사진 캐러셀, 물품명, 판매 상태, 가격, 상세 설명, 판매자 정보, [1:1 문의하기] CTA.
-- **API 의존성**: `[제안 / T2 계약 대기]` `/market/items/{id}` (기본 OpenAPI 계약: `GET /market-items/{itemId}` 매핑 검토).
+- **API 의존성**: `[제안 / 백엔드 담당 계약 대기]` `/market/items/{id}` (기본 OpenAPI 계약: `GET /market-items/{itemId}` 매핑 검토).
 
 ### SCN-USR-15: 집기 마켓 물품 등록/수정 (Market Item Edit Form)
 
 - **기능 매핑**: F18
 - **핵심 구성 요소**: 물품 사진 첨부, 물품명, 카테고리, 판매 가격, 상세 설명, 거래 희망 장소, [등록]/[수정] 버튼.
-- **API 의존성**: `[제안 / T2 계약 대기]` `/market/items` (기본 OpenAPI 계약: `POST /market-items` 매핑 검토).
+- **API 의존성**: `[제안 / 백엔드 담당 계약 대기]` `/market/items` (기본 OpenAPI 계약: `POST /market-items` 매핑 검토).
 
 ---
 
@@ -331,7 +331,7 @@
      - **비공개 권한 증빙 서류**: 임대차계약서 등 운영 검수자 전용 비공개 서류 (일반에 일체 비노출 안내).
   5. _검토 및 동의_: 등록 내용 전체 요약 검토, 운영 약관 동의, [초안 저장] 또는 [검수 신청 제출].
 - **화면 상태(States)**: _Content_, _Processing_, _Error_(증빙 파일 누락, 필수 항목 미입력).
-- **API 의존성**: `[제안 / T2 계약 대기]` `/provider/spaces`, `/media/presigned-url` (기본 OpenAPI 계약: `POST /provider/spaces`, `POST /media` 매핑 검토).
+- **API 의존성**: `[제안 / 백엔드 담당 계약 대기]` `/provider/spaces`, `/media/presigned-url` (기본 OpenAPI 계약: `POST /provider/spaces`, `POST /media` 매핑 검토).
 
 ### SCN-PRV-02: 공간 정보 수정 및 공개 제어 (Provider Space Edit & Visibility)
 
@@ -342,7 +342,7 @@
   - 정보 수정 폼: 기본 정보, 시설/비품 변경, 일정/요금 변경.
   - 저장/제출 버튼: [수정 초안 저장], [변경 검수 요청].
 - **화면 상태(States)**: _Content_, _Processing_, _Error_(버전 충돌 409).
-- **API 의존성**: `[제안 / T2 계약 대기]` `/provider/spaces/{id}`, `/provider/spaces/{id}/visibility` (기본 OpenAPI 계약: `PUT /provider/spaces/{spaceId}`, `POST /provider/spaces/{spaceId}/hide`, `POST /provider/spaces/{spaceId}/republication` 매핑 검토).
+- **API 의존성**: `[제안 / 백엔드 담당 계약 대기]` `/provider/spaces/{id}`, `/provider/spaces/{id}/visibility` (기본 OpenAPI 계약: `PUT /provider/spaces/{spaceId}`, `POST /provider/spaces/{spaceId}/hide`, `POST /provider/spaces/{spaceId}/republication` 매핑 검토).
 
 ### SCN-PRV-03: 받은 신청 검토 및 승인/거절 (Provider Application Review)
 
@@ -357,30 +357,30 @@
     - [신청 승인]: 승인 확인 다이얼로그(공간, 기간, 최종 합의 금액 재확인) 후 승인 확정 (`APPROVED` 상태).
 - **동시성 처리 및 일정 중복 안내**:
   - 승인 시 서버에서 원자적(atomic)으로 다른 예약과의 일정 중복 여부를 전수 검증하며, 경합 발생 시 `409 Conflict` 충돌 에러 안내 후 최신 상태로 새로고침됩니다.
-  - 제공자 승인 시 다른 동일 기간 신청의 '자동 취소' 또는 '자동 정리' 처리는 수행되지 않으며(취소/환불/정리 정책은 `POLICY_PENDING`), 동일 기간 타 신청 건에 대한 거절/해제 절차는 T1 정책 확정 대기 상태입니다.
-- **API 의존성**: `[제안 / T2 계약 대기]` `/provider/applications/{id}/approve`, `/provider/applications/{id}/reject` (기본 OpenAPI 계약: `POST /applications/{applicationId}/decision` 매핑 검토).
+  - 제공자 승인 시 다른 동일 기간 신청의 '자동 취소' 또는 '자동 정리' 처리는 수행되지 않으며(취소/환불/정리 정책은 `POLICY_PENDING`), 동일 기간 타 신청 건에 대한 거절/해제 절차는 기획·조정 담당 정책 확정 대기 상태입니다.
+- **API 의존성**: `[제안 / 백엔드 담당 계약 대기]` `/provider/applications/{id}/approve`, `/provider/applications/{id}/reject` (기본 OpenAPI 계약: `POST /applications/{applicationId}/decision` 매핑 검토).
 
 ### SCN-PRV-04: 제공자 내 공간 관리 (Provider Spaces List)
 
 - **기능 매핑**: F04, F05
 - **핵심 구성 요소**: 상태 필터, 내 공간 카드 목록, 상단 [새 공간 등록] 버튼(`SCN-PRV-01`).
-- **API 의존성**: `[제안 / T2 계약 대기]` `/provider/spaces` (기본 OpenAPI 계약: `GET /provider/spaces` 매핑 검토).
+- **API 의존성**: `[제안 / 백엔드 담당 계약 대기]` `/provider/spaces` (기본 OpenAPI 계약: `GET /provider/spaces` 매핑 검토).
 
 ### SCN-PRV-05: 제공자 받은 신청 목록 (Provider Received Applications)
 
 - **기능 매핑**: F13
 - **핵심 구성 요소**: 내 등록 공간 셀렉터, 상태 필터, 신청 건 리스트, 탭 시 상세 검토(`SCN-PRV-03`) 이동.
-- **API 의존성**: `[제안 / T2 계약 대기]` `/provider/applications` (기본 OpenAPI 계약: `GET /applications?role=provider` 매핑 검토).
+- **API 의존성**: `[제안 / 백엔드 담당 계약 대기]` `/provider/applications` (기본 OpenAPI 계약: `GET /applications?role=provider` 매핑 검토).
 
 ### SCN-PRV-06: 공간 검수 현황 및 보완 요청 (Space Review Status)
 
 - **기능 매핑**: F06
 - **핵심 구성 요소**: 제출된 공간 revision 정보, 검수 상태 배지(`PENDING_REVIEW`, `CHANGES_REQUESTED`, `REVIEW_APPROVED`), 관리자 검수 코멘트 및 보완 요청 사유, [수정하여 재제출] 버튼(`SCN-PRV-02` 연계).
-- **API 의존성**: `[제안 / T2 계약 대기]` `/provider/spaces/{id}/review-status` (기본 OpenAPI 계약: `GET /provider/spaces/{spaceId}/verification` 매핑 검토).
+- **API 의존성**: `[제안 / 백엔드 담당 계약 대기]` `/provider/spaces/{id}/review-status` (기본 OpenAPI 계약: `GET /provider/spaces/{spaceId}/verification` 매핑 검토).
 
 ---
 
-## 6. React 관리자 웹 화면군 (T8 전용, Android 앱 제외)
+## 6. React 관리자 웹 화면군 (이전 웹 담당 전용, Android 앱 제외)
 
 > [!NOTE]
-> 관리자 웹 화면(`SCN-ADM-01 ~ SCN-ADM-11`)은 T8(Admin Web 담당)의 별도 데스크톱 웹 환경 구축 범위이며, Android 모바일 앱 클라이언트에는 일체 포함되지 않습니다.
+> 관리자 웹 화면(`SCN-ADM-01 ~ SCN-ADM-11`)은 이전 웹 담당(Admin Web 담당)의 별도 데스크톱 웹 환경 구축 범위이며, Android 모바일 앱 클라이언트에는 일체 포함되지 않습니다.

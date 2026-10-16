@@ -3,7 +3,7 @@
 **이전 설계 참고자료** — 새 개발팀의 확정 계약이나 새 코드의 실행 결과가 아닙니다.
 최신 범위는 [개발 인계 기준](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-docs/blob/main/docs/product-scope.md)을 우선합니다. 관리자 웹은 제외하며 이전 시제품 코드는 이관하지 않습니다.
 
-본 폴더는 2026-10-16 스페이스클라우드 REA(Reverse Engineer Anything) 분석 산출물 중 디자인 및 와이어프레임 검토에 필수적인 선별 스크린샷 7종(약 1.2MB)을 격리 보관한 자급형 디자인 패키지입니다. 총 13.3MB 규모의 원본 JSON 번들(`*.evidence.json`)은 레포지토리 경량화 및 T1 코디네이터 지침에 따라 디자인 브랜치에 복제하지 않고, 원본 프로젝트 경로(`docs/project/spacecloud-prd-2026-10-16/evidence/`)의 해시와 식별자를 참조합니다.
+본 폴더는 2026-10-16 스페이스클라우드 REA(Reverse Engineer Anything) 분석 산출물 중 디자인 및 와이어프레임 검토에 필수적인 선별 스크린샷 7종(약 1.2MB)을 격리 보관한 자급형 디자인 패키지입니다. 총 13.3MB 규모의 원본 JSON 번들(`*.evidence.json`)은 레포지토리 경량화 및 기획·조정 담당 코디네이터 지침에 따라 디자인 브랜치에 복제하지 않고, 원본 프로젝트 경로(`docs/project/spacecloud-prd-2026-10-16/evidence/`)의 해시와 식별자를 참조합니다.
 
 ## 선별 시각 증거 목록 및 SHA-256 해시
 

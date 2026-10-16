@@ -4,7 +4,7 @@
 최신 범위는 [개발 인계 기준](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-docs/blob/main/docs/product-scope.md)을 우선합니다. 관리자 웹은 제외하며 이전 시제품 코드는 이관하지 않습니다.
 
 **문서 버전**: 2026-10-16 v1.0  
-**작성자**: T4 Design Author  
+**작성자**: 디자인 담당 Design Author  
 **상위 PRD**: [design_prd.md](../prd/2026-10-16/design_prd.md), [functional_prd.md](../prd/2026-10-16/functional_prd.md), [screens_prd.md](../prd/2026-10-16/screens_prd.md), [wireframe_prd.md](../prd/2026-10-16/wireframe_prd.md)  
 **핵심 토큰 및 시안**:
 

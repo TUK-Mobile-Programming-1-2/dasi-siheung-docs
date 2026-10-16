@@ -4,7 +4,7 @@
 최신 범위는 [개발 인계 기준](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-docs/blob/main/docs/product-scope.md)을 우선합니다. 관리자 웹은 제외하며 이전 시제품 코드는 이관하지 않습니다.
 
 **문서 버전**: 2026-10-16 v1.0  
-**작성자**: T4 Design Author  
+**작성자**: 디자인 담당 Design Author  
 **검토 기준**: [design_prd.md](../prd/2026-10-16/design_prd.md), [functional_prd.md](../prd/2026-10-16/functional_prd.md), [screens_prd.md](../prd/2026-10-16/screens_prd.md), [wireframe_prd.md](../prd/2026-10-16/wireframe_prd.md), [rea_analysis.md](../prd/2026-10-16/rea_analysis.md), [ADR 0007](../prd/decisions/0007-phone-and-password-authentication.md), [ADR 0008](../prd/decisions/0008-local-mvp-implementation.md), ADR 0009 (이전 자료의 참조, 이관 제외), [screen-flow.md](2026-10-16-screen-flow.md)
 
 ---
@@ -27,7 +27,7 @@
 2. **28개 Android SCN 전수 구현 및 관리자 웹 분리**:
    - 공통 7종(`SCN-COM-01~07`), 이용자 15종(`SCN-USR-01~15`), 제공자 6종(`SCN-PRV-01~06`) 총 **28개 고유 SCN 화면**을 단일 HTML 패키지 내 모바일 목업(393×852 CSS px)으로 완비.
    - 서브 상태 명세: 휴대폰 OTP 로그인(`COM-01-A`), ID/PW 로그인(`COM-01-B`), 가입 4단계(`COM-01-C~F`), 신규 빈 홈(`COM-01-G`, ADR 0008 WF-00), 필터 바텀시트(`USR-01-FILTER`) 완비.
-   - React 관리자 웹(`SCN-ADM-01~11`)은 T8 소유 범위로 Android 앱 클라이언트에서 명확히 배제.
+   - React 관리자 웹(`SCN-ADM-01~11`)은 이전 웹 담당 소유 범위로 Android 앱 클라이언트에서 명확히 배제.
 3. **탐색 및 SpaceCard 레이아웃**:
    - `SpaceCard`: 112×84dp (**4:3 비율**, 112/84 = 1.333) 썸네일, 일치 요금(`30,000원 / 일`), 상태 배지("금액 협의"), 후기/평점, 48dp 찜 토글.
    - `FilterSheet`: 편집 중인 임시 필터(`draftFilter`)와 실제 쿼리 반영 필터(`appliedFilter`) 분리, 명시적 [조건 초기화] 및 [적용하기] 바텀시트.

@@ -5,7 +5,7 @@
 
 **문서 버전**: v1.0.0 (Phase 1 Baseline)  
 **작성일**: 2026-10-02  
-**담당**: T5 (feat/qa)  
+**담당**: QA 담당 (feat/qa)  
 **기준**:
 
 - `docs/project/scope.md` (MVP 범위 및 협업 규칙)
@@ -146,10 +146,10 @@ public class ReservationConcurrencyTest {
 
 ## 3. CI/CD 파이프라인 게이팅 및 통과 기준
 
-모든 PR은 다음 품질 관문을 100% 통과해야만 T1에게 머지 요청될 수 있다:
+모든 PR은 다음 품질 관문을 100% 통과해야만 기획·조정 담당에게 머지 요청될 수 있다:
 
 1. **정적 검사 및 린트**:
-   - T7 도구 기반 `format:check`, `lint:markdown`, `lint:contracts`, `lint:secrets`, `lint:ownership` 무결 통과.
+   - 인프라 담당 도구 기반 `format:check`, `lint:markdown`, `lint:contracts`, `lint:secrets`, `lint:ownership` 무결 통과.
 2. **테스트 커버리지 기준 (2단계)**:
    - 핵심 비즈니스 로직(승인 충돌, 날짜 겹침, RBAC 인가, 세션 만료): 라인 커버리지 95% 이상.
    - API 엔드포인트: 100% 커버리지.
