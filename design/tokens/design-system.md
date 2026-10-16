@@ -12,7 +12,7 @@
 - 기본 토큰 참고: [`tokens.json`](tokens.json) (기존 라이트 팔레트, Figma 색상값의 정본 아님)
 - 화면 설계 상세 명세: [2026-10-16-screen-design-spec.md](../screens/2026-10-16-screen-design-spec.md)
 - 화면 전환 및 흐름도: [2026-10-16-screen-flow.md](../screens/2026-10-16-screen-flow.md)
-- 인터랙티브 와이어프레임: [index.html](../wireframes/2026-10-16-user-app/index.html)
+- 화면 시안과 와이어프레임: [Figma 파일](https://www.figma.com/design/twRqxJHU5E51kuZMdH6xjD/%EB%8B%A4%EC%8B%9C%EC%8B%9C%ED%9D%A5-%EC%95%B1-%EB%94%94%EC%9E%90%EC%9D%B8)
 
 ---
 
@@ -91,6 +91,6 @@
 
 - [2026-10-16-screen-design-spec.md](../screens/2026-10-16-screen-design-spec.md): 28개 Android SCN 정본 명세
 - [2026-10-16-screen-flow.md](../screens/2026-10-16-screen-flow.md): 28개 화면 전환 인벤토리 및 Mermaid 흐름도
-- [2026-10-16-wireframe-handoff.md](../screens/2026-10-16-wireframe-handoff.md): 와이어프레임 핸드오프 리포트
+- [2026-10-16-wireframe-handoff.md](../screens/2026-10-16-wireframe-handoff.md): Figma 화면 인계 및 과거 오프라인 산출물 정리 기록
 - [components.md](../screens/components.md): UI 컴포넌트 세부 규격
 - [ux-copywriting.md](../screens/ux-copywriting.md): 한국어 UX 라이팅 및 에러 메시지 표준

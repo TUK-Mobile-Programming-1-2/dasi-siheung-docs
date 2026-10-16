@@ -12,7 +12,6 @@ Figma에서 사용자 앱은 다크 테마를 기본으로 하며 하단 탭은 
 - [컴포넌트](screens/components.md)
 - [UX 문구](screens/ux-copywriting.md)
 - [디자인 시스템 및 토큰](tokens/design-system.md), [기본 토큰 JSON](tokens/tokens.json)
-- [Figma 기준 화면 인계](screens/2026-10-16-wireframe-handoff.md)
-- [기본 오프라인 화면 목업](wireframes/2026-10-16-user-app/index.html)
+- [Figma 화면 인계](screens/2026-10-16-wireframe-handoff.md)
 
-기존 PRD와 오프라인 와이어프레임은 기획 근거 및 참고물로 유지합니다. Figma 시각 디자인과 불일치하면 시각 표현은 Figma를 따르고, 정책·기능 계약은 [제품 범위](../docs/product-scope.md)와 [미정 결정](../docs/pending-decisions.md)에서 확인합니다. 목업에 보이는 예시 가격·날짜·사용자 정보는 실제 운영 데이터나 정책 확정값이 아닙니다.
+기존 PRD는 기획 근거로 유지합니다. 화면 시각물과 와이어프레임은 Figma에서 관리하고 저장소에는 복제하지 않습니다. Figma와 정책·기능 계약이 다를 경우 정책은 [제품 범위](../docs/product-scope.md)와 [미정 결정](../docs/pending-decisions.md)에서 확인합니다.

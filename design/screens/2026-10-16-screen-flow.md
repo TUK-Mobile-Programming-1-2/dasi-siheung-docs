@@ -11,7 +11,7 @@
 - PRD: [design_prd.md](../../reference/prd-2026-10-16/design_prd.md), [functional_prd.md](../../reference/prd-2026-10-16/functional_prd.md), [screens_prd.md](../../reference/prd-2026-10-16/screens_prd.md), [wireframe_prd.md](../../reference/prd-2026-10-16/wireframe_prd.md)
 - ADR: [0007 휴대폰 번호 OTP 인증](../../reference/decisions/0007-phone-and-password-authentication.md), 0008 로컬 MVP 구현 (이전 자료 참조 삭제), 0009 관리자 비밀번호 인증 (이전 자료의 참조, 이관 제외)
 - 화면 명세: [2026-10-16-screen-design-spec.md](2026-10-16-screen-design-spec.md), [components.md](components.md), [ux-copywriting.md](ux-copywriting.md)
-- 프로토타입: [design/wireframes/2026-10-16-user-app/index.html](../wireframes/2026-10-16-user-app/index.html)
+- 시각 화면 및 와이어프레임: [다시시흥 앱 디자인 Figma](https://www.figma.com/design/twRqxJHU5E51kuZMdH6xjD/%EB%8B%A4%EC%8B%9C%EC%8B%9C%ED%9D%A5-%EC%95%B1-%EB%94%94%EC%9E%90%EC%9D%B8)
 
 ---
 
@@ -21,7 +21,7 @@
 
 ### 1.1 핵심 상호작용 원칙
 
-1. **정적 인터랙티브 프로토타입 명시**: 와이어프레임 프로토타입(`index.html`)은 클라이언트 사이드 해시 라우팅(`#scn-...`) 기반의 정적 시안입니다. 백엔드 API와의 실제 통신 없이 UI 전환 흐름 및 상태를 시뮬레이션합니다.
+1. **Figma 시안 기준**: 화면 와이어프레임과 시각 시안은 연결된 Figma 파일에서 관리합니다. 이 저장소의 화면 흐름표는 화면 간 기능 관계를 설명합니다.
 2. **시맨틱 요소 및 48dp 터치 타깃 보장**: `cursor: pointer` 스타일의 비시맨틱 `<span>` 클릭을 전면 금지하며, 모든 상호작용 요소는 최소 48×48dp 터치 타깃을 갖는 `<button type="button">` 또는 `<a href="...">`로 구현합니다.
 3. **28개 정본 SCN 유지 및 서브 스크린 체계**: 정식 SCN 식별체계(28종)를 온전히 유지하면서, 복합 흐름(인증 단계, 필터 바텀시트 등)은 하위 상태 ID(`SCN-COM-01-A~G`, `SCN-USR-01-FILTER`)로 체계화합니다.
 4. **보호 행동 시 인증 가드(Auth Guard)**: 비로그인 둘러보기(Anonymous Browse) 중 '신청하기', '1:1 문의', '찜하기', '글쓰기/등록', '마이페이지' 등 보호 행동 진입 시 로그인 화면(`SCN-COM-01-A`)으로 유도하며, 인증 완료 후 원래 목적 화면으로 복귀합니다.
