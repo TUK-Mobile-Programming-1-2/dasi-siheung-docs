@@ -1,9 +1,8 @@
 # Android 사용자 앱 화면 설계 및 와이어프레임 핸드오프 (2026-10-16 정본)
 
-> 보존된 설계 초안입니다. 본문의 화면 ID·필수 기능·API·정책 수치·자동 마감은 미채택일 수 있습니다. 활성 기준은 문서 저장소의 docs/product-scope.md와 docs/pending-decisions.md를 따르며 새 계약으로 사용하지 않습니다.
+> 과거 오프라인 와이어프레임 산출물에 대한 기록입니다. 최신 시각 기준은 연결된 Figma의 `v2` 페이지이며, 이 문서는 그 파일을 대체하지 않습니다.
 
-**이전 설계 참고자료** — 새 개발팀의 확정 계약이나 새 코드의 실행 결과가 아닙니다.
-최신 범위는 [개발 인계 기준](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-docs/blob/main/docs/product-scope.md)을 우선합니다. 이전 시제품 코드는 이관하지 않습니다. 관리자 웹의 현재 범위는 공간 검수·승인·보완 요청이며 과거의 전체 관리자 기능군을 승인한 것은 아닙니다.
+**최신 시각 기준**: [다시시흥 앱 디자인 Figma](https://www.figma.com/design/twRqxJHU5E51kuZMdH6xjD/%EB%8B%A4%EC%8B%9C%EC%8B%9C%ED%9D%A5-%EC%95%B1-%EB%94%94%EC%9E%90%EC%9D%B8), `v2 · 00 컴포넌트` ~ `v2 · 06 제공자`.
 
 **문서 버전**: 2026-10-16 v1.0  
 **작성자**: 디자인 담당 Design Author  

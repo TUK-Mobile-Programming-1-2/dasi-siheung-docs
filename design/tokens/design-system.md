@@ -1,17 +1,15 @@
 # 다시 시흥 디자인 시스템 명세 및 접근성 기준 가이드
 
-> 보존된 설계 초안입니다. 본문의 화면 ID·필수 기능·API·정책 수치·자동 마감은 미채택일 수 있습니다. 활성 기준은 문서 저장소의 docs/product-scope.md와 docs/pending-decisions.md를 따르며 새 계약으로 사용하지 않습니다.
+> Figma의 v2 화면은 어두운 바탕, 밝은 텍스트, 파란색 핵심 액션을 사용합니다. 아래 밝은 팔레트 표는 과거 토큰 참고값이며 Figma 다크 화면의 색상 명세로 간주하지 않습니다.
 
-**이전 설계 참고자료** — 새 개발팀의 확정 계약이나 새 코드의 실행 결과가 아닙니다.
-최신 범위는 [개발 인계 기준](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-docs/blob/main/docs/product-scope.md)을 우선합니다. 이전 시제품 코드는 이관하지 않습니다. 관리자 웹의 현재 범위는 공간 검수·승인·보완 요청이며 과거의 전체 관리자 기능군을 승인한 것은 아닙니다.
+**시각 기준**: [다시시흥 앱 디자인 Figma](https://www.figma.com/design/twRqxJHU5E51kuZMdH6xjD/%EB%8B%A4%EC%8B%9C%EC%8B%9C%ED%9D%A5-%EC%95%B1-%EB%94%94%EC%9E%90%EC%9D%B8), `v2 · 00 컴포넌트` 및 화면군별 다크 프레임.
 
 **문서 버전**: 2026-10-16 v1.0  
 **작성자**: 디자인 담당 Design Author  
 **상위 PRD**: [design_prd.md](../../reference/prd-2026-10-16/design_prd.md), [functional_prd.md](../../reference/prd-2026-10-16/functional_prd.md), [screens_prd.md](../../reference/prd-2026-10-16/screens_prd.md), [wireframe_prd.md](../../reference/prd-2026-10-16/wireframe_prd.md)  
 **핵심 토큰 및 시안**:
 
-- 정본 동결 토큰: [`tokens.json`](tokens.json) (불변 정본 보존)
-- 2026-10-16 제안 토큰: [2026-10-16-proposed-tokens.json](../2026-10-16-proposed-tokens.json)
+- 기본 토큰 참고: [`tokens.json`](tokens.json) (기존 라이트 팔레트, Figma 색상값의 정본 아님)
 - 화면 설계 상세 명세: [2026-10-16-screen-design-spec.md](../screens/2026-10-16-screen-design-spec.md)
 - 화면 전환 및 흐름도: [2026-10-16-screen-flow.md](../screens/2026-10-16-screen-flow.md)
 - 인터랙티브 와이어프레임: [index.html](../wireframes/2026-10-16-user-app/index.html)
@@ -20,7 +18,7 @@
 
 ## 1. 개요 및 디자인 시스템 체계
 
-본 문서는 '다시 시흥(Dasi Siheung)' 서비스의 Android 사용자 앱 및 관리자 웹에 적용되는 **통합 디자인 시스템 엔트리 가이드**입니다. 2026-10-16 스페이스클라우드 REA(Reverse Engineer Anything) 벤치마킹 분석 및 4대 신규 PRD, ADR(0007, 0008, 0009)을 수용하여 모던 머티리얼 블루/슬레이트 그린 기반의 일관된 시각 체계와 WCAG 2.2 AA 접근성 표준을 규정합니다.
+이 문서는 다시시흥 앱의 Figma v2 디자인을 읽기 위한 참고 가이드입니다. 화면에서 확인되는 시각 언어는 짙은 차콜/네이비 계열 배경, 다크 카드와 입력면, 흰색·회색 텍스트, 선명한 블루 CTA, 상태별 초록·노랑·빨강 배지입니다. 정확한 컬러 토큰·타입 스케일·접근성 대비 수치는 Figma Variables/컴포넌트에서 확인해 이 문서에 반영해야 하며, 아래의 기존 라이트 테마 대비 수치는 다크 테마에 그대로 적용하지 않습니다.
 
 ---
 

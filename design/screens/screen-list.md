@@ -1,9 +1,8 @@
 # 다시시흥 화면 목록 및 역할별 흐름 (Screen List Contract)
 
-> 보존된 설계 초안입니다. 본문의 화면 ID·필수 기능·API·정책 수치·자동 마감은 미채택일 수 있습니다. 활성 기준은 문서 저장소의 docs/product-scope.md와 docs/pending-decisions.md를 따르며 새 계약으로 사용하지 않습니다.
+> 연결된 Figma 파일의 `v2` 화면명을 기준으로 정리한 화면 목록입니다. 표시된 목업 데이터는 예시이며 운영 정책·API 계약을 대신하지 않습니다.
 
-**이전 설계 참고자료** — 새 개발팀의 확정 계약이나 새 코드의 실행 결과가 아닙니다.
-최신 범위는 [개발 인계 기준](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-docs/blob/main/docs/product-scope.md)을 우선합니다. 이전 시제품 코드는 이관하지 않습니다. 관리자 웹의 현재 범위는 공간 검수·승인·보완 요청이며 과거의 전체 관리자 기능군을 승인한 것은 아닙니다.
+**시각 기준**: [다시시흥 앱 디자인 Figma](https://www.figma.com/design/twRqxJHU5E51kuZMdH6xjD/%EB%8B%A4%EC%8B%9C%EC%8B%9C%ED%9D%A5-%EC%95%B1-%EB%94%94%EC%9E%90%EC%9D%B8). 기본 사용자 내비게이션은 공간 탐색·커뮤니티·내 활동 3탭이며, 제공자 전용 작업도 앱 화면군에 포함됩니다.
 
 버전: 2026-10-16 v0.2 (스페이스클라우드 REA 재분석 및 신규 PRD 반영 정본)
 대응 근거: [functional_prd.md](../../reference/prd-2026-10-16/functional_prd.md), [screens_prd.md](../../reference/prd-2026-10-16/screens_prd.md), [ADR 0007](../../reference/decisions/0007-phone-and-password-authentication.md), ADR 0008 (이전 자료 참조 삭제)

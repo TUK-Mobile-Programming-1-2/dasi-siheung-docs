@@ -1,9 +1,8 @@
 # 다시 시흥 (Dasi Siheung) 화면 흐름 및 전환 명세서 (Screen Flow Specification)
 
-> 보존된 설계 초안입니다. 본문의 화면 ID·필수 기능·API·정책 수치·자동 마감은 미채택일 수 있습니다. 활성 기준은 문서 저장소의 docs/product-scope.md와 docs/pending-decisions.md를 따르며 새 계약으로 사용하지 않습니다.
+> 기존 PRD 기반 전환표는 기능 흐름 참고용입니다. 실제 시각 화면과 하단 내비게이션은 [연결 Figma v2](https://www.figma.com/design/twRqxJHU5E51kuZMdH6xjD/%EB%8B%A4%EC%8B%9C%EC%8B%9C%ED%9D%A5-%EC%95%B1-%EB%94%94%EC%9E%90%EC%9D%B8)를 기준으로 합니다.
 
-**이전 설계 참고자료** — 새 개발팀의 확정 계약이나 새 코드의 실행 결과가 아닙니다.
-최신 범위는 [개발 인계 기준](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-docs/blob/main/docs/product-scope.md)을 우선합니다. 이전 시제품 코드는 이관하지 않습니다. 관리자 웹의 현재 범위는 공간 검수·승인·보완 요청이며 과거의 전체 관리자 기능군을 승인한 것은 아닙니다.
+**시각 기준**: 연결된 Figma 파일 `v2 · 00 컴포넌트` ~ `v2 · 06 제공자`. 정책과 기능 범위는 [제품 범위](../../docs/product-scope.md), [미정 결정](../../docs/pending-decisions.md)을 확인합니다.
 
 **문서 버전**: 2026-10-16 v1.0  
 **작성자**: 디자인 담당 Design Author  
@@ -309,3 +308,8 @@ flowchart TD
    - `Error Badge (REJECTED)`: 배경 `#FCE8E6`, 텍스트 `#B3261E` (명도 대비 **5.55:1**, 통과)
    - `Neutral Badge (HIDDEN / no_info)`: 배경 `#F1F3F4`, 텍스트 `#5F6368` (명도 대비 **5.44:1**, 통과)
 3. **상태 피드백**: 모든 버튼 및 탭은 `:hover`, `:active`, `:focus-visible` 상태에 대한 명확한 포커스 링(`outline: 2px solid #1A73E8; outline-offset: 2px`)을 지원합니다.
+# Figma v2 기준 보충
+
+기존 PRD 흐름도는 정책·기능 구조 참고용입니다. 화면 배치와 내비게이션 표현은 [Figma v2](https://www.figma.com/design/twRqxJHU5E51kuZMdH6xjD/%EB%8B%A4%EC%8B%9C%EC%8B%9C%ED%9D%A5-%EC%95%B1-%EB%94%94%EC%9E%90%EC%9D%B8)를 따릅니다. 현재 파일에서 확인되는 하단 주 내비게이션은 **공간 탐색 → 커뮤니티 → 내 활동** 3탭입니다. 인증 온보딩에는 휴대폰 OTP 로그인, ID/PW 로그인 및 가입 4단계(약관/역할, 휴대폰 OTP, 계정 ID/PW, 가입 완료)가 있습니다. 내 활동에는 신청 내역·찜 목록·후기가, 제공자 화면군에는 공간 관리·신청 처리·검수 보완이 포함됩니다.
+
+이 Figma 보충 내용은 아래의 기존 Mermaid/화면 인벤토리를 삭제하거나 제품 정책으로 승격하지 않습니다. 이전 4탭 또는 화면 ID와 Figma가 다르면 Figma 시각 흐름을 기준으로 문서를 후속 정리하세요.

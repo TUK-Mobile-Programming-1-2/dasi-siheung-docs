@@ -1,29 +1,28 @@
 # 다시시흥 화면 설계 및 디자인 상세 명세서 (Screen Design Specification)
 
-> 보존된 설계 초안입니다. 본문의 화면 ID·필수 기능·API·정책 수치·자동 마감은 미채택일 수 있습니다. 활성 기준은 문서 저장소의 docs/product-scope.md와 docs/pending-decisions.md를 따르며 새 계약으로 사용하지 않습니다.
+> Figma `v2` 페이지를 확인해 작성한 화면 디자인 참고 문서입니다. 화면과 예시 문구는 연결된 Figma 파일을 기준으로 하며, 목업의 날짜·가격·상태는 샘플 데이터입니다. 비즈니스 정책과 API 계약은 제품 범위와 미정 결정 문서를 함께 확인하세요.
 
-**이전 설계 참고자료** — 새 개발팀의 확정 계약이나 새 코드의 실행 결과가 아닙니다.
-최신 범위는 [개발 인계 기준](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-docs/blob/main/docs/product-scope.md)을 우선합니다. 이전 시제품 코드는 이관하지 않습니다. 관리자 웹의 현재 범위는 공간 검수·승인·보완 요청이며 과거의 전체 관리자 기능군을 승인한 것은 아닙니다.
+**시각 디자인 기준**: [다시시흥 앱 디자인 Figma](https://www.figma.com/design/twRqxJHU5E51kuZMdH6xjD/%EB%8B%A4%EC%8B%9C%EC%8B%9C%ED%9D%A5-%EC%95%B1-%EB%94%94%EC%9E%90%EC%9D%B8), 페이지 `v2 · 00 컴포넌트` ~ `v2 · 06 제공자`. 화면군별 라이트/다크 프레임이 함께 있는 경우 이 문서는 다크 프레임을 기본 시각 기준으로 기술합니다.
 
 **문서 버전**: 2026-10-16 v0.2 (스페이스클라우드 REA 재분석 및 신규 PRD 정본 동기화)
 **작성자**: 디자인 담당 Design Author
-**검토 기준**: [design_prd.md](../../reference/prd-2026-10-16/design_prd.md), [functional_prd.md](../../reference/prd-2026-10-16/functional_prd.md), [screens_prd.md](../../reference/prd-2026-10-16/screens_prd.md), [wireframe_prd.md](../../reference/prd-2026-10-16/wireframe_prd.md), [rea_analysis.md](../prd/2026-10-16/rea_analysis.md)
+**검토 기준**: [Figma v2](https://www.figma.com/design/twRqxJHU5E51kuZMdH6xjD/%EB%8B%A4%EC%8B%9C%EC%8B%9C%ED%9D%A5-%EC%95%B1-%EB%94%94%EC%9E%90%EC%9D%B8), [design_prd.md](../../reference/prd-2026-10-16/design_prd.md), [functional_prd.md](../../reference/prd-2026-10-16/functional_prd.md), [screens_prd.md](../../reference/prd-2026-10-16/screens_prd.md), [wireframe_prd.md](../../reference/prd-2026-10-16/wireframe_prd.md), [rea_analysis.md](../../reference/prd-2026-10-16/rea_analysis.md)
 
 ---
 
 ## 1. 개요 및 추적성 (Traceability)
 
-본 명세서는 2026-10-16 신규 스페이스클라우드 REA(Reverse Engineer Anything) 벤치마킹 분석 결과 및 관련 기능·디자인·화면·와이어프레임 PRD를 정본으로 수용하여 다시시흥 Android 클라이언트의 화면 구조와 UI 컴포넌트 규격을 완결한 디자인 상세 명세서입니다. 모든 소스 PRD와 ADR 결정문은 디자인 브랜치 내 자급형 사본(`design/prd/2026-10-16/`, `design/prd/decisions/`)으로 수록되어 레포지토리 내에서 완결된 상대 링크를 제공합니다.
+이 명세서는 연결된 Figma의 `v2` 화면 구성을 설명합니다. Figma에는 인증·온보딩, 공통 컴포넌트, 탐색·신청, 커뮤니티, 내 활동, 제공자 화면군이 정리되어 있습니다. 과거 PRD와 와이어프레임은 보조 참고자료이며, 시각적 세부가 다르면 Figma 프레임을 우선합니다.
 
 ### 1.1 소스 PRD 무결성 검증 (SHA-256 Hashes)
 
 | 소스 PRD 문서 (자급 사본 경로)                                                                | SHA-256 해시                                                       | 주요 반영 내용                                                                                 |
 | :-------------------------------------------------------------------------------------------- | :----------------------------------------------------------------- | :--------------------------------------------------------------------------------------------- |
-| [`design/prd/2026-10-16/design_prd.md`](../../reference/prd-2026-10-16/design_prd.md)         | `46b348c4aee510ca12ec67397271d45d2e40c0ec4858f5c9b776f4b9e12534ed` | 머티리얼 블루/슬레이트 그린 팔레트, 48dp 터치 타깃, SpaceCard, 비품 4분류                      |
-| [`design/prd/2026-10-16/functional_prd.md`](../../reference/prd-2026-10-16/functional_prd.md) | `87807333bbc858b6fcebe78b26ee12fad3fc44314a0920f78745fc04a8e76747` | F01~F21 기능 요구, 휴대폰 OTP 가입 및 듀얼 로그인, 서버 일정 중복 차단                         |
-| [`design/prd/2026-10-16/screens_prd.md`](../../reference/prd-2026-10-16/screens_prd.md)       | `d9d98611fe0c5f0e511e1a41e0294f20c4d36c853b75c9f5533636f63dda8ad8` | 28개 Android SCN ID 매핑, IA, 6대 표준 상태(Loading/Content/Empty/Error/Permission/Processing) |
-| [`design/prd/2026-10-16/wireframe_prd.md`](../../reference/prd-2026-10-16/wireframe_prd.md)   | `d25187bb710aaeffde5e8d16e0dc1d9d826a1c7b952c82021991f9e1d1cbde81` | WF-00~WF-10 와이어프레임 구조, Compact/Medium 반응형 창 그리드                                 |
-| [`design/prd/2026-10-16/rea_analysis.md`](../prd/2026-10-16/rea_analysis.md)                  | `9789706985e2e22bad8ab982c32aa03f81aed00dee6e59b36fd76307e51b130b` | REA E01~E06 근거 및 선별 시각 증거 7종 매핑                                                    |
+| [`design_prd.md`](../../reference/prd-2026-10-16/design_prd.md)         | `46b348c4aee510ca12ec67397271d45d2e40c0ec4858f5c9b776f4b9e12534ed` | 기존 디자인 PRD 근거, Figma v2의 다크 화면과 차이가 있을 수 있음 |
+| [`functional_prd.md`](../../reference/prd-2026-10-16/functional_prd.md) | `87807333bbc858b6fcebe78b26ee12fad3fc44314a0920f78745fc04a8e76747` | 기능 요구 참고 |
+| [`screens_prd.md`](../../reference/prd-2026-10-16/screens_prd.md)       | `d9d98611fe0c5f0e511e1a41e0294f20c4d36c853b75c9f5533636f63dda8ad8` | 기존 화면 ID 및 IA 참고 |
+| [`wireframe_prd.md`](../../reference/prd-2026-10-16/wireframe_prd.md)   | `d25187bb710aaeffde5e8d16e0dc1d9d826a1c7b952c82021991f9e1d1cbde81` | 기존 와이어프레임 참고 |
+| [`rea_analysis.md`](../../reference/prd-2026-10-16/rea_analysis.md)     | `9789706985e2e22bad8ab982c32aa03f81aed00dee6e59b36fd76307e51b130b` | 제품 레퍼런스 조사 기록 |
 
 ### 1.2 아키텍처 결정 기록(ADR) 준수 현황
 
@@ -35,7 +34,7 @@
 
 ## 2. 디자인 토큰 및 WCAG 2.2 AA 접근성 검증
 
-정본 토큰(`docs/design-tokens/tokens.json`)을 안전하게 보존하며, 2026-10-16 신규 PRD 검토용 확장 테마(`design/2026-10-16-proposed-tokens.json`)의 명도 대비를 공식 상대 휘도 공식에 따라 전수 계산하여 검증했습니다.
+기존 PRD 기반 라이트 팔레트 [`tokens.json`](../tokens/tokens.json)은 참고용입니다. Figma v2 화면은 다크 테마이므로 이 라이트 팔레트의 대비 수치를 Figma 화면에 대한 검증 결과로 간주하지 않습니다. Figma Variables의 컬러 토큰을 확인해 별도 갱신해야 합니다.
 
 ### 2.1 명도 대비(Contrast Ratio) 전수 계산표
 
