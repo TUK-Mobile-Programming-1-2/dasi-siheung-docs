@@ -137,6 +137,411 @@
       "sha256": "a0a0d63fa97f09ce34642c9ec3c794d3ef510091203b570997fd47d6e43fb23f",
       "sourceBranchSnapshot": "working-tree-reference",
       "transformed": false
+    },
+    {
+      "source": "feat-design/docs/screens/2026-10-16-screen-design-spec.md",
+      "destination": "design/screens/2026-10-16-screen-design-spec.md",
+      "sourceSha256": "2f8b651a4d4bd025d7c49aeff116602c26b952c8f6cd6268eefb0b2321173df0",
+      "sha256": "14699f925be69b41cb42f18a9b48782ccc3f76ff040e705998f2728e5fc1caf8",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": true,
+      "consolidatedFrom": "dasi-siheung-design"
+    },
+    {
+      "source": "feat-design/docs/screens/2026-10-16-screen-flow.md",
+      "destination": "design/screens/2026-10-16-screen-flow.md",
+      "sourceSha256": "63aed9306a139f158eac3e63c1579a4fb476d8a76f12c608f9c451d70b2aeec1",
+      "sha256": "a08272351a9acd66a43e257f9d2a4abac369f6fd405ebb0d8145b9316344944f",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": true,
+      "consolidatedFrom": "dasi-siheung-design"
+    },
+    {
+      "source": "feat-design/docs/screens/2026-10-16-wireframe-handoff.md",
+      "destination": "design/screens/2026-10-16-wireframe-handoff.md",
+      "sourceSha256": "1d99e49e085d4fd55f6cdfa7a0581a025a2dcfb73555048d02741584b3bc50e4",
+      "sha256": "978dc270cee88698a9781fa21af0b90804a3f6114d7a78211809ef62a1741a8d",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": true,
+      "consolidatedFrom": "dasi-siheung-design"
+    },
+    {
+      "source": "feat-design/docs/screens/components.md",
+      "destination": "design/screens/components.md",
+      "sourceSha256": "adaec244447defbe69e7e88717bab2425bac974dd66d911917bc4717ecf34021",
+      "sha256": "56d85891bd64e32230d21f48b72365ae49b8de92e1d587e4a8382dcfbc522552",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": true,
+      "consolidatedFrom": "dasi-siheung-design"
+    },
+    {
+      "source": "feat-design/docs/screens/screen-list.md",
+      "destination": "design/screens/screen-list.md",
+      "sourceSha256": "41d4274876b5b438ca74886b622e7f176d663b17c4fca6e63b75b0aff731f66b",
+      "sha256": "0b1f0dfc828be6b8fcd61d1d1540e9ad4341cb1bf3d15dacd76bdd35994a6650",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": true,
+      "consolidatedFrom": "dasi-siheung-design"
+    },
+    {
+      "source": "feat-design/docs/screens/ux-copywriting.md",
+      "destination": "design/screens/ux-copywriting.md",
+      "sourceSha256": "ed1958300fe453ac8628699b72358c8284ae9dd07f3ec783271cec871f6c5d6b",
+      "sha256": "0a4af4e8e6609775d054a6338a31d1c28d65a78b4b397f9c20e90d47501caad8",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": true,
+      "consolidatedFrom": "dasi-siheung-design"
+    },
+    {
+      "source": "feat-design/docs/design-tokens/design-system.md",
+      "destination": "design/tokens/design-system.md",
+      "sourceSha256": "8a6388b9c8e1eadd0c963ffa8dda9722f6469a54b236528c8eb0ecd2460585a3",
+      "sha256": "353dc7ccb735089fb105f0390f59137fbf3cf405c4b0b3051b15fe70debe692d",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": true,
+      "consolidatedFrom": "dasi-siheung-design"
+    },
+    {
+      "source": "feat-design/docs/design-tokens/tokens.json",
+      "destination": "design/tokens/tokens.json",
+      "sourceSha256": "174ee8c9793b6240f9bfa0718772c237ef345360585070fea9f3c75f1c88546e",
+      "sha256": "a4fd14a2bc90631f3852fcbc93c6056601e650f2ea21a6a7df05323a6e81450a",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": true,
+      "consolidatedFrom": "dasi-siheung-design"
+    },
+    {
+      "source": "feat-design/design/2026-10-16-proposed-tokens.json",
+      "destination": "design/2026-10-16-proposed-tokens.json",
+      "sourceSha256": "9a0260ba32217fafdc9bdc915245ca8ce57eb20e11cc2f85893027cda1e7481f",
+      "sha256": "ded88894d604652806d5e20ce7a417646845d569f5f43f18ebe7e99953ba5c6a",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": true,
+      "consolidatedFrom": "dasi-siheung-design"
+    },
+    {
+      "source": "feat-design/design/prd/2026-10-16/design_prd.md",
+      "destination": "design/prd/2026-10-16/design_prd.md",
+      "sourceSha256": "46b348c4aee510ca12ec67397271d45d2e40c0ec4858f5c9b776f4b9e12534ed",
+      "sha256": "1bfe8c68d73ef6a1b3476344ca38459e5f9b1b7555b8b074232bf65739359204",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": true,
+      "consolidatedFrom": "dasi-siheung-design"
+    },
+    {
+      "source": "feat-design/design/prd/2026-10-16/functional_prd.md",
+      "destination": "design/prd/2026-10-16/functional_prd.md",
+      "sourceSha256": "87807333bbc858b6fcebe78b26ee12fad3fc44314a0920f78745fc04a8e76747",
+      "sha256": "b6d3bcd3170cf42c9696e336cf0082ecb304c80d6a932af630558319410b69b4",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": true,
+      "consolidatedFrom": "dasi-siheung-design"
+    },
+    {
+      "source": "feat-design/design/prd/2026-10-16/rea_analysis.md",
+      "destination": "design/prd/2026-10-16/rea_analysis.md",
+      "sourceSha256": "322d739e261cfff6cb20da79c7aae5eae08aa48ecfef8b9628113d7e0d89c9ac",
+      "sha256": "23fb520d5dcfe12021af893b85ef28b1ba1739b5e6281fc20ae7218bf68e8e3a",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": true,
+      "consolidatedFrom": "dasi-siheung-design"
+    },
+    {
+      "source": "feat-design/design/prd/2026-10-16/screens_prd.md",
+      "destination": "design/prd/2026-10-16/screens_prd.md",
+      "sourceSha256": "d9d98611fe0c5f0e511e1a41e0294f20c4d36c853b75c9f5533636f63dda8ad8",
+      "sha256": "37b78bf6182db2c41fce5b3d331fd6039ef3804742b477b0ae762cc528e94278",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": true,
+      "consolidatedFrom": "dasi-siheung-design"
+    },
+    {
+      "source": "feat-design/design/prd/2026-10-16/wireframe_prd.md",
+      "destination": "design/prd/2026-10-16/wireframe_prd.md",
+      "sourceSha256": "d25187bb710aaeffde5e8d16e0dc1d9d826a1c7b952c82021991f9e1d1cbde81",
+      "sha256": "0a623fa390a1dcda8bafcba970add2d811af9967297bd3de8a759fed22d2efe5",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": true,
+      "consolidatedFrom": "dasi-siheung-design"
+    },
+    {
+      "source": "feat-design/design/prd/decisions/0007-phone-and-password-authentication.md",
+      "destination": "design/prd/decisions/0007-phone-and-password-authentication.md",
+      "sourceSha256": "13e4455406e2cbc035ed1f99949d1b0363bde554e218e9ceda4d74319b682b3f",
+      "sha256": "4fb7a6cffbf8a5ea15fbdfc4434c07766e8ab8b66cb25cfa97de22aa16e0b959",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": true,
+      "consolidatedFrom": "dasi-siheung-design"
+    },
+    {
+      "source": "feat-design/design/prd/decisions/0008-local-mvp-implementation.md",
+      "destination": "design/prd/decisions/0008-local-mvp-implementation.md",
+      "sourceSha256": "dbc1fdc13c79d10654293fc258ed360f7791a1228978b0788a58e60ba9232b27",
+      "sha256": "f0e5add7051662e83d985e0474f65e95746cf9f91f5bb42c158d406ec0ae3461",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": true,
+      "consolidatedFrom": "dasi-siheung-design"
+    },
+    {
+      "source": "feat-design/design/prd/project/2026-10-15-team-development.md",
+      "destination": "design/prd/project/2026-10-15-team-development.md",
+      "sourceSha256": "4fd424dd75f013a4fbe10442824bed82feb2a35fc2a5c0c50597985d0b201efe",
+      "sha256": "385792b620efe6f457341aeb7643e7a2d281863a1e06ae3f7467dde8b333e915",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": true,
+      "consolidatedFrom": "dasi-siheung-design"
+    },
+    {
+      "source": "feat-design/design/prd/spacecloud-reference-2026-10-16/analysis.md",
+      "destination": "design/prd/spacecloud-reference-2026-10-16/analysis.md",
+      "sourceSha256": "379e66834b145ad2dec6fd1c42fb309c4cfda8f71bd196659029bca3e1675701",
+      "sha256": "813472cfb314ea6413af5f38650b23e6fd8651bd5e333c7375f482eade838641",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": true,
+      "consolidatedFrom": "dasi-siheung-design"
+    },
+    {
+      "source": "feat-design/design/rea-evidence-selective/01-search.png",
+      "destination": "design/rea-evidence-selective/01-search.png",
+      "sourceSha256": "1131af46b97cc7eb8864ba822fa9c5b024b51c4b43129daec6fe2e51e3944419",
+      "sha256": "1131af46b97cc7eb8864ba822fa9c5b024b51c4b43129daec6fe2e51e3944419",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": false,
+      "consolidatedFrom": "dasi-siheung-design"
+    },
+    {
+      "source": "feat-design/design/rea-evidence-selective/02-filters.png",
+      "destination": "design/rea-evidence-selective/02-filters.png",
+      "sourceSha256": "9bec72edad94e59b3751e148364af72430788effa18f03203e8e18f02aaa901e",
+      "sha256": "9bec72edad94e59b3751e148364af72430788effa18f03203e8e18f02aaa901e",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": false,
+      "consolidatedFrom": "dasi-siheung-design"
+    },
+    {
+      "source": "feat-design/design/rea-evidence-selective/03-map.png",
+      "destination": "design/rea-evidence-selective/03-map.png",
+      "sourceSha256": "570f5cfeecebd8b7574620683bb24fbb394d5aacb58f4164003dca1f25d6ee4c",
+      "sha256": "570f5cfeecebd8b7574620683bb24fbb394d5aacb58f4164003dca1f25d6ee4c",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": false,
+      "consolidatedFrom": "dasi-siheung-design"
+    },
+    {
+      "source": "feat-design/design/rea-evidence-selective/04-detail.png",
+      "destination": "design/rea-evidence-selective/04-detail.png",
+      "sourceSha256": "04313b63cec52c15c624d70e6394ffe971b7ac9d4a50a964d922d79b1269cd34",
+      "sha256": "04313b63cec52c15c624d70e6394ffe971b7ac9d4a50a964d922d79b1269cd34",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": false,
+      "consolidatedFrom": "dasi-siheung-design"
+    },
+    {
+      "source": "feat-design/design/rea-evidence-selective/05-price-options.png",
+      "destination": "design/rea-evidence-selective/05-price-options.png",
+      "sourceSha256": "2375ecb92f4a1d801a39e7a5654ad989a9b82901708305e82b6960ee12e1245a",
+      "sha256": "2375ecb92f4a1d801a39e7a5654ad989a9b82901708305e82b6960ee12e1245a",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": false,
+      "consolidatedFrom": "dasi-siheung-design"
+    },
+    {
+      "source": "feat-design/design/rea-evidence-selective/06-login-gate.png",
+      "destination": "design/rea-evidence-selective/06-login-gate.png",
+      "sourceSha256": "c98c103effef835bb0873ac3c0f3fb61f21243f28976760042806018a99ef522",
+      "sha256": "c98c103effef835bb0873ac3c0f3fb61f21243f28976760042806018a99ef522",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": false,
+      "consolidatedFrom": "dasi-siheung-design"
+    },
+    {
+      "source": "feat-design/design/rea-evidence-selective/07-filter-applied.png",
+      "destination": "design/rea-evidence-selective/07-filter-applied.png",
+      "sourceSha256": "c26f2dfa79e124a2b2f75ecdd187ce47ef7e81595767aae905a43e8be7df934f",
+      "sha256": "c26f2dfa79e124a2b2f75ecdd187ce47ef7e81595767aae905a43e8be7df934f",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": false,
+      "consolidatedFrom": "dasi-siheung-design"
+    },
+    {
+      "source": "feat-design/design/rea-evidence-selective/manifest.md",
+      "destination": "design/rea-evidence-selective/manifest.md",
+      "sourceSha256": "38d1d8cfdee9629d1f9c2dbdc110a448cfe9dacaa188c0f4cff584b636220bab",
+      "sha256": "6e0cd1d508df9c92cf531c85577ec3d507e1c646f8589ce8ce128ca1ea2928c0",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": true,
+      "consolidatedFrom": "dasi-siheung-design"
+    },
+    {
+      "source": "feat-design/design/references/2026-10-16/mobbin.md",
+      "destination": "design/references/2026-10-16/mobbin.md",
+      "sourceSha256": "d3af7f667fbd2aa5e92ad56232214ced84ab1f1034b5e584c96fc19a1decbb89",
+      "sha256": "3902217a538466578bdb030a549407e2b3dff2f920ea2fc274eb297f35eb9bf5",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": true,
+      "consolidatedFrom": "dasi-siheung-design"
+    },
+    {
+      "source": "feat-design/design/references/2026-10-16/surfit.md",
+      "destination": "design/references/2026-10-16/surfit.md",
+      "sourceSha256": "79cd95f638e8e944a6869de4335f1a96d3e596131d3107d5e10b78b621b9e6e2",
+      "sha256": "5e85005eae7f49b91e37a7b3337e781db7ada3c13399d6f64e13518872b0bd8f",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": true,
+      "consolidatedFrom": "dasi-siheung-design"
+    },
+    {
+      "source": "feat-design/design/references/2026-10-16/uibowl.md",
+      "destination": "design/references/2026-10-16/uibowl.md",
+      "sourceSha256": "d77187da433995e2d4898310e1de3109b7b99db0b7c737e971a565fc5a9355ab",
+      "sha256": "3df362b2e3654cd06dc3196791205a470201ff3f12562559afe814f1a2dde3a4",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": true,
+      "consolidatedFrom": "dasi-siheung-design"
+    },
+    {
+      "source": "feat-design/design/wireframes/2026-10-16-user-app/index.html",
+      "destination": "design/wireframes/2026-10-16-user-app/index.html",
+      "sourceSha256": "98c944f5dd98fcb1cdf9386788a9ad138d68d21cf30ff8cabf01f517bfc2d17c",
+      "sha256": "98c944f5dd98fcb1cdf9386788a9ad138d68d21cf30ff8cabf01f517bfc2d17c",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": false,
+      "consolidatedFrom": "dasi-siheung-design"
+    },
+    {
+      "source": "feat-design/design/wireframes/2026-10-16-user-app/wireframes-full.png",
+      "destination": "design/wireframes/2026-10-16-user-app/wireframes-full.png",
+      "sourceSha256": "aa2599ee56de4ced4d5406b2e06df6aa8f82151439261600888c0750e22952b8",
+      "sha256": "aa2599ee56de4ced4d5406b2e06df6aa8f82151439261600888c0750e22952b8",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": false,
+      "consolidatedFrom": "dasi-siheung-design"
+    },
+    {
+      "source": "feat-design/design/wireframes/2026-10-16-user-app/wireframes-preview.png",
+      "destination": "design/wireframes/2026-10-16-user-app/wireframes-preview.png",
+      "sourceSha256": "c370602818b4df409e23ee2806bf3e1cf71bc10fa04f70cc1061a4d1504621ac",
+      "sha256": "c370602818b4df409e23ee2806bf3e1cf71bc10fa04f70cc1061a4d1504621ac",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": false,
+      "consolidatedFrom": "dasi-siheung-design"
+    },
+    {
+      "source": "feat-design/design/wireframes/2026-10-16-user-app/wireframes.pdf",
+      "destination": "design/wireframes/2026-10-16-user-app/wireframes.pdf",
+      "sourceSha256": "d6d52077d02f31cb694a42b4d4eb9057a92c4441add318895cde720f63f61a49",
+      "sha256": "d6d52077d02f31cb694a42b4d4eb9057a92c4441add318895cde720f63f61a49",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": false,
+      "consolidatedFrom": "dasi-siheung-design"
+    },
+    {
+      "source": "feat-design/design/wireframes/2026-10-16-user-app-v2/DESIGN-BRIEF.md",
+      "destination": "design/wireframes/2026-10-16-user-app-v2/DESIGN-BRIEF.md",
+      "sourceSha256": "322fba0c29ff9123d0370e636604b619bad8adf713f0af5d4160a293e5fcbd7d",
+      "sha256": "7553c51ebb40a427851de79f66ed3cfff0d787ea89d2a606c818ca344cf1aa32",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": true,
+      "consolidatedFrom": "dasi-siheung-design"
+    },
+    {
+      "source": "feat-design/design/wireframes/2026-10-16-user-app-v2/REBALANCING.md",
+      "destination": "design/wireframes/2026-10-16-user-app-v2/REBALANCING.md",
+      "sourceSha256": "553fdacb55a1f9f3d87ed2ae7c8b82119f9f7141f2c5e8064ec7401dda3f7f0a",
+      "sha256": "6080f5db80925ad2a38402c0c94f3d0cd56e655144e93edc680b228d1559dbba",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": true,
+      "consolidatedFrom": "dasi-siheung-design"
+    },
+    {
+      "source": "feat-design/design/wireframes/2026-10-16-user-app-v2/index-A.html",
+      "destination": "design/wireframes/2026-10-16-user-app-v2/index-A.html",
+      "sourceSha256": "dfe5dc30d63ff056fdf46cef7092139b96c8ce7091633f11173700aea27fe98c",
+      "sha256": "dfe5dc30d63ff056fdf46cef7092139b96c8ce7091633f11173700aea27fe98c",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": false,
+      "consolidatedFrom": "dasi-siheung-design"
+    },
+    {
+      "source": "feat-design/design/wireframes/2026-10-16-user-app-v2/index-B.html",
+      "destination": "design/wireframes/2026-10-16-user-app-v2/index-B.html",
+      "sourceSha256": "16082f297b5c738164c607991d8cf69749d78b1a0badba4ecfd2510472e54b61",
+      "sha256": "16082f297b5c738164c607991d8cf69749d78b1a0badba4ecfd2510472e54b61",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": false,
+      "consolidatedFrom": "dasi-siheung-design"
+    },
+    {
+      "source": "feat-design/design/wireframes/2026-10-16-user-app-v2/index-C.html",
+      "destination": "design/wireframes/2026-10-16-user-app-v2/index-C.html",
+      "sourceSha256": "c2894f0f87712dc97e77c85d4deea69cdaa501f96590db631cc9ddcf3b8ef6ff",
+      "sha256": "c2894f0f87712dc97e77c85d4deea69cdaa501f96590db631cc9ddcf3b8ef6ff",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": false,
+      "consolidatedFrom": "dasi-siheung-design"
+    },
+    {
+      "source": "feat-design/design/wireframes/2026-10-16-user-app-v2/index.html",
+      "destination": "design/wireframes/2026-10-16-user-app-v2/index.html",
+      "sourceSha256": "451ac4c77e3c2df9a9df18ae533f5840bd0708a7432120f0b61af00133083502",
+      "sha256": "451ac4c77e3c2df9a9df18ae533f5840bd0708a7432120f0b61af00133083502",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": false,
+      "consolidatedFrom": "dasi-siheung-design"
+    },
+    {
+      "source": "feat-qa/docs/qa/adr0007-acceptance.md",
+      "destination": "qa/acceptance-drafts/adr0007-acceptance.md",
+      "sourceSha256": "69f029941ca900adeb1097e63f65b32e58e93894198c56a3496870420f1d7c10",
+      "sha256": "82c92789271929a3b97653e4b36577cfcb861c25e1e9da83cc265829d2bce036",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": true,
+      "consolidatedFrom": "dasi-siheung-qa"
+    },
+    {
+      "source": "feat-qa/docs/qa/2026-10-14-screen-acceptance.md",
+      "destination": "qa/acceptance-drafts/2026-10-14-screen-acceptance.md",
+      "sourceSha256": "b62fc80adda4aa09e78fb281f41e6f2b206872cd17f38bb41e7cf282a0e9597b",
+      "sha256": "d46526f34f4ecdaad8f9ffb8c6cb4ad5103753376b103e87dc366ad6f03995fd",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": true,
+      "consolidatedFrom": "dasi-siheung-qa"
+    },
+    {
+      "source": "feat-qa/docs/qa/verification-matrix.md",
+      "destination": "qa/acceptance-drafts/verification-matrix.md",
+      "sourceSha256": "386519050d66ae9e05ee1ca238bd6d8a342ad0df17a298f7d3b95ef3a6744493",
+      "sha256": "a922eb606555e3c7433647ec1245d3c62a02188a34615a13ba4d48fa71f932b0",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": true,
+      "consolidatedFrom": "dasi-siheung-qa"
+    },
+    {
+      "source": "feat-qa/docs/qa/traceability-matrix.md",
+      "destination": "qa/acceptance-drafts/traceability-matrix.md",
+      "sourceSha256": "a8bd1a96d112ef3e8d479c214fcb2835cfd28f909e6b6e334a7bce46b75be109",
+      "sha256": "56cab51075f417e0f32707c70076df73f03857110cc916c3e48075533b181e16",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": true,
+      "consolidatedFrom": "dasi-siheung-qa"
+    },
+    {
+      "source": "feat-qa/docs/qa/test-execution-strategy.md",
+      "destination": "qa/acceptance-drafts/test-execution-strategy.md",
+      "sourceSha256": "05789e7fdced79240d9891db3ea673771c1305f1d0189c51a0853b68d93d6009",
+      "sha256": "3a54127cbbfcbb8ab5552a2db5e423a35e5cce950d2986a374bef49712f94dd2",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": true,
+      "consolidatedFrom": "dasi-siheung-qa"
+    },
+    {
+      "source": "feat-qa/docs/qa/legacy-reconciliation.md",
+      "destination": "qa/acceptance-drafts/legacy-reconciliation.md",
+      "sourceSha256": "9e3a4c44967a1b296d5bf702c2430609fa48268dfd9fadcddb8c8d904e2937bc",
+      "sha256": "5f52f650f7290f4c6235af5f0e96455a05bb3ed61f931a6be30a6dcb5ec90258",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": true,
+      "consolidatedFrom": "dasi-siheung-qa"
     }
   ]
 }

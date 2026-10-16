@@ -1,6 +1,6 @@
 # 메인 서버 예약 저장소 정리안 — 승인 대기
 
-대상: `TUK-Mobile-Programming-1-2/dasi-siheung` 한 곳. 신규 자료 저장소 6개와 기존 작업 폴더는 대상이 아닙니다.
+대상: `TUK-Mobile-Programming-1-2/dasi-siheung` 한 곳. 신규 자료 저장소 4개와 기존 작업 폴더는 대상이 아닙니다.
 
 ## 완료 후 허락받을 정리 범위
 

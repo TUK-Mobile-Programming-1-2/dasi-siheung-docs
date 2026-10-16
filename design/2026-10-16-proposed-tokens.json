@@ -1,0 +1,409 @@
+{
+  "meta": {
+    "status": "PROPOSED",
+    "version": "2026-10-16-v0.2",
+    "description": "2026-10-16 스페이스클라우드 PRD(design_prd.md, functional_prd.md) 기반 Android 머티리얼 블루·슬레이트 그린 제안 토큰",
+    "canonical_reference": "docs/design-tokens/tokens.json",
+    "local_prd_sources": {
+      "design_prd": "design/prd/2026-10-16/design_prd.md",
+      "functional_prd": "design/prd/2026-10-16/functional_prd.md",
+      "screens_prd": "design/prd/2026-10-16/screens_prd.md",
+      "wireframe_prd": "design/prd/2026-10-16/wireframe_prd.md",
+      "rea_analysis": "design/prd/2026-10-16/rea_analysis.md"
+    },
+    "source_prd_sha256": {
+      "design_prd": "46b348c4aee510ca12ec67397271d45d2e40c0ec4858f5c9b776f4b9e12534ed",
+      "functional_prd": "87807333bbc858b6fcebe78b26ee12fad3fc44314a0920f78745fc04a8e76747",
+      "screens_prd": "d9d98611fe0c5f0e511e1a41e0294f20c4d36c853b75c9f5533636f63dda8ad8",
+      "wireframe_prd": "d25187bb710aaeffde5e8d16e0dc1d9d826a1c7b952c82021991f9e1d1cbde81",
+      "rea_analysis": "9789706985e2e22bad8ab982c32aa03f81aed00dee6e59b36fd76307e51b130b"
+    },
+    "computed_contrast_notes": {
+      "primary_on_white": "4.51:1 (WCAG 2.2 AA 일반 텍스트 4.5:1 충족)",
+      "primary_on_surface": "4.05:1 (18pt 이상 대형 텍스트 3.0:1에만 충족, 일반 작은 텍스트 사용 지양)",
+      "primary_pressed_on_white": "6.95:1 (WCAG 2.2 AA 충족)",
+      "primary_pressed_on_primary_container": "6.06:1 (WCAG 2.2 AA 4.5:1 충족, primaryContainer 위 배지/칩 텍스트 권장)",
+      "secondary_on_white": "6.46:1 (WCAG 2.2 AA 충족)",
+      "secondary_on_surface": "5.80:1 (WCAG 2.2 AA 충족)",
+      "outline_on_white": "4.53:1 (WCAG 2.2 SC 1.4.11 비텍스트 컨트롤 테두리 3.0:1 통과)",
+      "outline_on_surface": "4.07:1 (WCAG 2.2 SC 1.4.11 비텍스트 컨트롤 테두리 3.0:1 통과, 단 텍스트 사용 시 4.5:1 미달이므로 텍스트에는 text_secondary 적용)",
+      "divider_on_white": "1.37:1 (비필수 장식용 요소로 SC 1.4.11 적용 예외)",
+      "text_primary_on_white": "16.10:1 (WCAG 2.2 AAA 7.0:1 충족)",
+      "text_primary_on_surface": "14.46:1 (WCAG 2.2 AAA 7.0:1 충족)",
+      "text_primary_on_primary_container": "14.05:1 (WCAG 2.2 AAA 7.0:1 충족)",
+      "text_secondary_on_white": "6.05:1 (WCAG 2.2 AA 충족)",
+      "text_secondary_on_surface": "5.44:1 (WCAG 2.2 AA 충족, no_info/HIDDEN 배지 텍스트 권장)",
+      "error_on_white": "4.77:1 (WCAG 2.2 AA 충족)",
+      "error_dark_on_error_container": "5.55:1 (WCAG 2.2 AA 4.5:1 충족, errorContainer 위 배지 텍스트 권장)",
+      "success_on_white": "5.95:1 (WCAG 2.2 AA 충족)",
+      "success_on_success_container": "5.24:1 (WCAG 2.2 AA 4.5:1 충족)",
+      "warning_on_white": "5.93:1 (WCAG 2.2 AA 충족, 고대비 다크 앰버)",
+      "warning_on_warning_container": "5.53:1 (WCAG 2.2 AA 4.5:1 충족)"
+    }
+  },
+  "colors": {
+    "primary": {
+      "value": "#1A73E8",
+      "description": "구글 머티리얼 블루, 주 행동 유도(CTA) 및 핵심 인터랙션",
+      "contrast_ratio_on_white": "4.51:1",
+      "mapping": {
+        "android": "md.sys.color.primary",
+        "web": "var(--color-primary)"
+      }
+    },
+    "on_primary": {
+      "value": "#FFFFFF",
+      "description": "Primary 색상 위의 텍스트 및 아이콘",
+      "contrast_ratio_on_primary": "4.51:1",
+      "mapping": {
+        "android": "md.sys.color.onPrimary",
+        "web": "var(--color-on-primary)"
+      }
+    },
+    "primary_pressed": {
+      "value": "#1557B0",
+      "description": "Primary 누름 상태 및 primaryContainer 위 고대비(6.06:1) 텍스트",
+      "contrast_ratio_on_white": "6.95:1",
+      "contrast_ratio_on_primary_container": "6.06:1",
+      "mapping": {
+        "android": "md.sys.color.primaryPressed",
+        "web": "var(--color-primary-pressed)"
+      }
+    },
+    "primary_container": {
+      "value": "#E8F0FE",
+      "description": "선택된 칩, 소프트 하이라이트 배경",
+      "mapping": {
+        "android": "md.sys.color.primaryContainer",
+        "web": "var(--color-primary-container)"
+      }
+    },
+    "secondary": {
+      "value": "#4F6356",
+      "description": "보조 액션, 탭, 세컨더리 UI 요소의 슬레이트 그린",
+      "contrast_ratio_on_white": "6.46:1",
+      "contrast_ratio_on_surface": "5.80:1",
+      "mapping": {
+        "android": "md.sys.color.secondary",
+        "web": "var(--color-secondary)"
+      }
+    },
+    "secondary_container": {
+      "value": "#E7EEE8",
+      "description": "비품 정보 및 보조면 배경",
+      "mapping": {
+        "android": "md.sys.color.secondaryContainer",
+        "web": "var(--color-secondary-container)"
+      }
+    },
+    "background": {
+      "value": "#FFFFFF",
+      "description": "기본 앱 배경색 (클린 화이트)",
+      "mapping": {
+        "android": "md.sys.color.background",
+        "web": "var(--color-background)"
+      }
+    },
+    "surface": {
+      "value": "#F1F3F4",
+      "description": "카드, 바텀시트, 칩 배경 표면색",
+      "mapping": {
+        "android": "md.sys.color.surface",
+        "web": "var(--color-surface)"
+      }
+    },
+    "surface_variant": {
+      "value": "#E8EAED",
+      "description": "스켈레톤 및 음영 구분 표면색",
+      "mapping": {
+        "android": "md.sys.color.surfaceVariant",
+        "web": "var(--color-surface-variant)"
+      }
+    },
+    "outline": {
+      "value": "#747775",
+      "description": "입력창, 체크박스 등 대화형 컨트롤 필수 테두리 (WCAG 2.2 SC 1.4.11 비텍스트 대비 3.0:1 통과)",
+      "contrast_ratio_on_white": "4.53:1",
+      "contrast_ratio_on_surface": "4.07:1",
+      "mapping": {
+        "android": "md.sys.color.outline",
+        "web": "var(--color-outline)"
+      }
+    },
+    "divider": {
+      "value": "#DADCE0",
+      "description": "장식용 구분선 및 미세 분할선 (비필수 장식 요소, SC 1.4.11 예외)",
+      "contrast_ratio_on_white": "1.37:1",
+      "contrast_ratio_on_surface": "1.23:1",
+      "mapping": {
+        "android": "md.sys.color.outlineVariant",
+        "web": "var(--color-divider)"
+      }
+    },
+    "text_primary": {
+      "value": "#202124",
+      "description": "주요 텍스트 (본문, 헤드라인)",
+      "contrast_ratio_on_white": "16.10:1",
+      "contrast_ratio_on_surface": "14.46:1",
+      "mapping": {
+        "android": "md.sys.color.onBackground",
+        "web": "var(--color-text-primary)"
+      }
+    },
+    "text_secondary": {
+      "value": "#5F6368",
+      "description": "보조 텍스트 (캡션, 부가설명, 메타데이터, no_info/HIDDEN 배지 텍스트)",
+      "contrast_ratio_on_white": "6.05:1",
+      "contrast_ratio_on_surface": "5.44:1",
+      "mapping": {
+        "android": "md.sys.color.onSurfaceVariant",
+        "web": "var(--color-text-secondary)"
+      }
+    },
+    "error": {
+      "value": "#D93025",
+      "description": "오류, 충돌, 삭제 위험 경고 (흰 배경 위)",
+      "contrast_ratio_on_white": "4.77:1",
+      "mapping": {
+        "android": "md.sys.color.error",
+        "web": "var(--color-error)"
+      }
+    },
+    "error_dark": {
+      "value": "#B3261E",
+      "description": "errorContainer 배경 위 4.5:1 이상(5.55:1) 고대비 에러 텍스트",
+      "contrast_ratio_on_error_container": "5.55:1",
+      "mapping": {
+        "android": "md.sys.color.onErrorContainer",
+        "web": "var(--color-error-dark)"
+      }
+    },
+    "error_container": {
+      "value": "#FCE8E6",
+      "description": "오류 배너 및 경고 배경 틴트",
+      "mapping": {
+        "android": "md.sys.color.errorContainer",
+        "web": "var(--color-error-container)"
+      }
+    },
+    "success": {
+      "value": "#137333",
+      "description": "성공, 확정, 검수 승인 완료 상태 텍스트",
+      "contrast_ratio_on_white": "5.95:1",
+      "contrast_ratio_on_success_container": "5.24:1",
+      "mapping": {
+        "android": "md.sys.color.success",
+        "web": "var(--color-success)"
+      }
+    },
+    "success_container": {
+      "value": "#E6F4EA",
+      "description": "성공 칩 및 배지 배경 틴트",
+      "mapping": {
+        "android": "md.sys.color.successContainer",
+        "web": "var(--color-success-container)"
+      }
+    },
+    "warning": {
+      "value": "#8A5A00",
+      "description": "추가 비용, 검수 대기, 정책 대기 상태 (고대비 다크 앰버)",
+      "contrast_ratio_on_white": "5.93:1",
+      "contrast_ratio_on_warning_container": "5.53:1",
+      "mapping": {
+        "android": "md.sys.color.warning",
+        "web": "var(--color-warning)"
+      }
+    },
+    "warning_container": {
+      "value": "#FEF7E0",
+      "description": "주의 및 추가비용 칩 배경 틴트",
+      "mapping": {
+        "android": "md.sys.color.warningContainer",
+        "web": "var(--color-warning-container)"
+      }
+    },
+    "scrim": {
+      "value": "rgba(0, 0, 0, 0.40)",
+      "description": "모달 및 바텀시트 딤 배경",
+      "mapping": {
+        "android": "md.sys.color.scrim",
+        "web": "var(--color-scrim)"
+      }
+    }
+  },
+  "equipment_states": {
+    "included": {
+      "label": "포함",
+      "badge_color": "#137333",
+      "background": "#E6F4EA",
+      "contrast_ratio": "5.24:1 (WCAG AA 충족)",
+      "description": "공간 이용 요금에 기본 포함되어 별도 비용 없이 이용 가능한 시설/비품"
+    },
+    "additional_fee": {
+      "label": "추가 비용",
+      "badge_color": "#8A5A00",
+      "background": "#FEF7E0",
+      "contrast_ratio": "5.53:1 (WCAG AA 충족)",
+      "description": "구비되어 있으나 사전 신청 및 추가 요금이 발생하는 시설/비품"
+    },
+    "user_brings": {
+      "label": "직접 준비",
+      "badge_color": "#5F6368",
+      "background": "#F1F3F4",
+      "contrast_ratio": "5.44:1 (WCAG AA 충족)",
+      "description": "공간에 구비되어 있지 않아 이용자/창작자가 직접 반입해야 하는 비품"
+    },
+    "no_info": {
+      "label": "정보 없음",
+      "badge_color": "#5F6368",
+      "background": "#F1F3F4",
+      "contrast_ratio": "5.44:1 (WCAG AA 충족, outline색 대신 text_secondary 적용)",
+      "description": "제공자가 상태를 등록하지 않아 확인 및 문의가 필요한 항목"
+    }
+  },
+  "status_badges": {
+    "SUBMITTED": {
+      "label": "신청 접수",
+      "badge_color": "#1557B0",
+      "background": "#E8F0FE",
+      "contrast_ratio": "6.06:1 (WCAG AA 충족, primaryPressed 적용)",
+      "description": "이용 신청서 제출 완료 (날짜 미점유 상태, 제공자 승인 대기)"
+    },
+    "APPROVED": {
+      "label": "예약 확정",
+      "badge_color": "#137333",
+      "background": "#E6F4EA",
+      "contrast_ratio": "5.24:1 (WCAG AA 충족)",
+      "description": "제공자 승인 및 서버 트랜잭션 중복 검증 완료 (일정 확정)"
+    },
+    "REJECTED": {
+      "label": "신청 거절",
+      "badge_color": "#B3261E",
+      "background": "#FCE8E6",
+      "contrast_ratio": "5.55:1 (WCAG AA 충족, error_dark 적용)",
+      "description": "제공자가 사유와 함께 신청을 반려함"
+    },
+    "COMPLETED": {
+      "label": "이용 완료",
+      "badge_color": "#202124",
+      "background": "#F1F3F4",
+      "contrast_ratio": "14.46:1 (WCAG AAA 충족)",
+      "description": "공간 이용 및 원상복구 점검이 정상 완료됨 (후기 작성 가능)"
+    },
+    "PENDING_REVIEW": {
+      "label": "검수 대기",
+      "badge_color": "#8A5A00",
+      "background": "#FEF7E0",
+      "contrast_ratio": "5.53:1 (WCAG AA 충족)",
+      "description": "공간 등록/수정 후 관리자 심사 대기 상태 (미공개)"
+    },
+    "REVIEW_APPROVED": {
+      "label": "검수 승인",
+      "badge_color": "#137333",
+      "background": "#E6F4EA",
+      "contrast_ratio": "5.24:1 (WCAG AA 충족)",
+      "description": "관리자 증빙 검수 완료 상태"
+    },
+    "DRAFT": {
+      "label": "초안",
+      "badge_color": "#5F6368",
+      "background": "#F1F3F4",
+      "contrast_ratio": "5.44:1 (WCAG AA 충족)",
+      "description": "작성 중인 미제출 초안"
+    },
+    "HIDDEN": {
+      "label": "숨김",
+      "badge_color": "#5F6368",
+      "background": "#F1F3F4",
+      "contrast_ratio": "5.44:1 (WCAG AA 충족, outline색 대신 text_secondary 적용)",
+      "description": "공개 목록에서 일시 비공개된 공간"
+    },
+    "PUBLISHED": {
+      "label": "공개중",
+      "badge_color": "#137333",
+      "background": "#E6F4EA",
+      "contrast_ratio": "5.24:1 (WCAG AA 충족)",
+      "description": "일반 사용자에게 노출 및 검색 가능한 상태"
+    }
+  },
+  "typography": {
+    "h1": {
+      "size": "24",
+      "line_height": "32",
+      "weight": "700",
+      "usage": "화면 제목, 공간명",
+      "mapping": { "android": "24.sp", "web": "1.5rem" }
+    },
+    "title": {
+      "size": "20",
+      "line_height": "28",
+      "weight": "700",
+      "usage": "섹션 제목",
+      "mapping": { "android": "20.sp", "web": "1.25rem" }
+    },
+    "subtitle": {
+      "size": "18",
+      "line_height": "26",
+      "weight": "600",
+      "usage": "카드명, 가격",
+      "mapping": { "android": "18.sp", "web": "1.125rem" }
+    },
+    "body1": {
+      "size": "16",
+      "line_height": "24",
+      "weight": "400",
+      "usage": "본문 텍스트, 폼 입력",
+      "mapping": { "android": "16.sp", "web": "1rem" }
+    },
+    "label": {
+      "size": "14",
+      "line_height": "20",
+      "weight": "600",
+      "usage": "버튼 라벨, 필드 라벨, 탭",
+      "mapping": { "android": "14.sp", "web": "0.875rem" }
+    },
+    "body2": {
+      "size": "14",
+      "line_height": "20",
+      "weight": "400",
+      "usage": "위치 요약, 단위 안내",
+      "mapping": { "android": "14.sp", "web": "0.875rem" }
+    },
+    "caption": {
+      "size": "12",
+      "line_height": "16",
+      "weight": "400",
+      "usage": "부가 설명, 메타데이터 시각",
+      "mapping": { "android": "12.sp", "web": "0.75rem" }
+    }
+  },
+  "spacing": {
+    "xs": {
+      "value": "4px",
+      "mapping": { "android": "4.dp", "web": "0.25rem" }
+    },
+    "sm": { "value": "8px", "mapping": { "android": "8.dp", "web": "0.5rem" } },
+    "md_sm": {
+      "value": "12px",
+      "mapping": { "android": "12.dp", "web": "0.75rem" }
+    },
+    "md": { "value": "16px", "mapping": { "android": "16.dp", "web": "1rem" } },
+    "lg": {
+      "value": "24px",
+      "mapping": { "android": "24.dp", "web": "1.5rem" }
+    },
+    "xl": { "value": "32px", "mapping": { "android": "32.dp", "web": "2rem" } }
+  },
+  "touch_areas": {
+    "minimum": {
+      "value": "48",
+      "description": "Android 최소 터치 영역 (WCAG 2.2 AA SC 2.5.8 충족)",
+      "mapping": { "android": "48.dp", "web": "3rem" }
+    },
+    "primary_button": {
+      "value": "56",
+      "description": "주요 행동 유도 버튼(CTA) 권장 높이",
+      "mapping": { "android": "56.dp", "web": "3.5rem" }
+    }
+  }
+}
