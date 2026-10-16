@@ -1,11 +1,13 @@
 # 다시 시흥 디자인 시스템 명세 및 접근성 기준 가이드
 
+> 보존된 설계 초안입니다. 본문의 화면 ID·필수 기능·API·정책 수치·자동 마감은 미채택일 수 있습니다. 활성 기준은 문서 저장소의 docs/product-scope.md와 docs/pending-decisions.md를 따르며 새 계약으로 사용하지 않습니다.
+
 **이전 설계 참고자료** — 새 개발팀의 확정 계약이나 새 코드의 실행 결과가 아닙니다.
-최신 범위는 [개발 인계 기준](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-docs/blob/main/docs/product-scope.md)을 우선합니다. 관리자 웹은 제외하며 이전 시제품 코드는 이관하지 않습니다.
+최신 범위는 [개발 인계 기준](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-docs/blob/main/docs/product-scope.md)을 우선합니다. 이전 시제품 코드는 이관하지 않습니다. 관리자 웹의 현재 범위는 공간 검수·승인·보완 요청이며 과거의 전체 관리자 기능군을 승인한 것은 아닙니다.
 
 **문서 버전**: 2026-10-16 v1.0  
 **작성자**: 디자인 담당 Design Author  
-**상위 PRD**: [design_prd.md](../prd/2026-10-16/design_prd.md), [functional_prd.md](../prd/2026-10-16/functional_prd.md), [screens_prd.md](../prd/2026-10-16/screens_prd.md), [wireframe_prd.md](../prd/2026-10-16/wireframe_prd.md)  
+**상위 PRD**: [design_prd.md](../../reference/prd-2026-10-16/design_prd.md), [functional_prd.md](../../reference/prd-2026-10-16/functional_prd.md), [screens_prd.md](../../reference/prd-2026-10-16/screens_prd.md), [wireframe_prd.md](../../reference/prd-2026-10-16/wireframe_prd.md)  
 **핵심 토큰 및 시안**:
 
 - 정본 동결 토큰: [`tokens.json`](tokens.json) (불변 정본 보존)
