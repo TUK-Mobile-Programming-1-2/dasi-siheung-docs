@@ -8,6 +8,7 @@
 | 화면 디자인 | Figma |
 | API 명세 | [Swagger UI](https://port-0-dasi-siheung-backend-mvi7gzqc5a140e65.sel3.cloudtype.app/swagger-ui.html), [backend](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-backend) 저장소 문서 |
 | Android 앱 | [dasi-siheung-android](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-android) |
+| iOS 앱 | [dasi-siheung-ios](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-ios) |
 | 관리자 웹 | [dasi-siheung-web](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-web) |
 | 서버 · DB | [dasi-siheung-backend](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-backend) |
 
