@@ -1,29 +1,20 @@
-# 다시시흥 — 기획·디자인·QA·공통 결정
+# 다시시흥 — 초기 문서 보관
 
-새 개발자가 처음부터 구현합니다. 이전 앱·서버 코드와 일회성 실행 기록은 재사용하지 않습니다.
+이 저장소는 2026-10-16 개발 착수 시점의 인계 자료를 보관합니다. 현재 작업 기준은 아래 위치에 있습니다.
 
-## 저장소 역할
+| 자료 | 현재 위치 |
+| --- | --- |
+| 기획 · 기능 명세 | 팀 Notion 워크스페이스 (최종 기능 목록, 백엔드 연동 가이드) |
+| 화면 디자인 | Figma |
+| API 명세 | [Swagger UI](https://port-0-dasi-siheung-backend-mvi7gzqc5a140e65.sel3.cloudtype.app/swagger-ui.html), [backend](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-backend) 저장소 문서 |
+| Android 앱 | [dasi-siheung-android](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-android) |
+| iOS 앱 | [dasi-siheung-ios](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-ios) |
+| 관리자 웹 | [dasi-siheung-web](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-web) |
+| 서버 · DB | [dasi-siheung-backend](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-backend) |
 
-| 저장소                                                                        | 역할                              |
-| ----------------------------------------------------------------------------- | --------------------------------- |
-| [backend](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-backend) | 서버 API·인증·도메인·데이터베이스 |
-| [android](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-android) | 공통·이용자·제공자 Android 앱     |
-| [web](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-web)         | 공간 검수·승인용 관리자 웹        |
-| [infra](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-infra)     | 테스트·운영 환경 설정             |
-| [docs](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-docs)       | 기획·디자인·QA·공통 결정          |
+## 보관 문서
 
-기존 dasi-siheung은 사용자 요청대로 main·develop의 예약 목적 README만 유지하고 이전 작업 브랜치·초안 PR을 정리합니다. 테스트·운영은 infra에서 구분합니다.
+- [제품 범위](docs/product-scope.md) · [미정 항목](docs/pending-decisions.md) · [브랜치 운영](docs/branching.md) · [개발 인계](docs/developer-brief.md)
+- [디자인](design/README.md) · [QA 계획](qa/README.md)
 
-## 먼저 읽기
-
-- [제품 범위](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-docs/blob/main/docs/product-scope.md)
-- [미정 항목](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-docs/blob/main/docs/pending-decisions.md)
-- [브랜치 운영](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-docs/blob/main/docs/branching.md)
-- [개발 인계](docs/developer-brief.md)
-
-main은 검토 기준, develop은 개발 통합 기준이며 직접 push 대신 PR로 반영합니다. 현재 구현·실행 환경은 없습니다.
-
-- [디자인](design/README.md)
-- [QA 계획](qa/README.md)
-- [정리 기록](docs/cleanup-record.md)
-- [Orca 구성안](docs/orca-workspace-plan.md)
+보관 문서는 착수 시점 기준이며 이후 결정과 다를 수 있습니다.
